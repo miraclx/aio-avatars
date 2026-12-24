@@ -1,7 +1,8 @@
+// The list changes when a pack is added, so readers may keep it an hour.
 const CORS = {
   'access-control-allow-origin': '*',
   'access-control-allow-methods': 'GET, HEAD, OPTIONS',
-  'cache-control': 'no-store',
+  'cache-control': 'public, max-age=3600',
 };
 export default {
   async fetch(request, env) {

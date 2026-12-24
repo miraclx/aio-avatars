@@ -1,39 +1,69 @@
-# Avatar Packs for AIOHub
+# AIO Avatars
 
-The default avatar gallery and pack manifest for [AIOHub](https://github.com/miraclx/aiohub).
+Profile pictures for everyone on your [AIOHub](https://github.com/miraclx/aiohub): 100 packs and 3,643 pictures, from
+Nuvio's artwork, community brand avatars and DiceBear's styles. Browse them at
+[aio-avatars.miraclx.workers.dev](https://aio-avatars.miraclx.workers.dev/).
 
-The Worker serves:
+## Use it
 
-- `/` - the gallery page to browse sources, packs, categories and pictures.
-- `/packs.json` - the manifest AIOHub reads for its picture picker.
-- `/:file` - static assets from `public/`.
+AIOHub reads this list from the start. Open your profile, choose Picture, and pick one.
 
-The manifest contains 100 packs and 3,643 pictures: Nuvio (42), eight Brand packs
-(2,509), 69 DiceBear styles with 12 seeds each (828), and 22 DiceBear Animated
-styles with 12 SVG seeds each (264).
+Any app can read the same list:
 
-Pictures are remote URLs. No avatar artwork is bundled or stored here. Each pack
-keeps its credit, source link and license note in `public/data.json`. The
-`/packs.json` route reads that file and sends CORS headers for other apps.
+```
+$ curl -s https://aio-avatars.miraclx.workers.dev/packs.json | jq '.packs[0] | {name, count: (.items | length), first: .items[0]}'
+{
+  "name": "Nuvio",
+  "count": 42,
+  "first": {
+    "id": "avatar_saul_goodman",
+    "name": "Bao",
+    "category": "animals",
+    "url": "https://api.nuvio.tv/storage/v1/object/public/avatars/animals/bao-v1.png",
+    "file": "animals/bao-v1.png",
+    "bg": "#FF7900"
+  }
+}
+```
 
-## Files
+Every picture is a link to where its artist publishes it. This site lists them and stores none.
 
-- `src/index.js` - Worker routes for the manifest and static gallery.
-- `public/data.json` - pack catalog and manifest data.
-- `public/index.html`, `public/app.js`, `public/style.css` - browser gallery.
-- `wrangler.jsonc` - Cloudflare Worker and static assets config.
+## Add your own pack
 
-## Run and deploy
+Serve a file of the same shape over https and add its address in AIOHub under Hub, General, Avatar packs. Its packs
+show beside these.
 
-```sh
+```json
+{
+  "version": 2,
+  "packs": [
+    {
+      "id": "garden",
+      "name": "Garden",
+      "source": "Your name or site",
+      "shape": "circle",
+      "license": "CC BY 4.0",
+      "credit": "Drawn by you.",
+      "creditUrl": "https://example.com/",
+      "items": [
+        {"id": "fern", "name": "Fern", "category": "plants", "url": "https://example.com/fern.png"}
+      ]
+    }
+  ]
+}
+```
+
+Picture links must be https. `shape` is `circle` or `square`, and `category` groups the pictures inside a pack.
+
+## Run your own copy
+
+```
 npx wrangler deploy
 ```
 
-The live manifest is at
-`https://aio-avatars.miraclx.workers.dev/packs.json`. Point AIOHub at it under
-**Hub -> General -> Avatar packs**, or leave the field empty to use it by default.
+The packs live in `public/data.json`. The gallery is `public/index.html`, `public/app.js` and `public/style.css`.
 
 ## License
 
-MIT or Apache-2.0, at your option, unless a file says otherwise. Pack metadata
-keeps each source's own credits and license notes.
+MIT or Apache-2.0, at your option, unless a file says otherwise. Each pack carries its source's own credit and license
+in `public/data.json`.
