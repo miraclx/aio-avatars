@@ -1,0 +1,436 @@
+{
+  "name": "Pals",
+  "packs": [
+    {
+      "id": "pals",
+      "name": "Pals",
+      "shape": "circle",
+      "source": "AIO Avatars",
+      "license": "MIT",
+      "credit": "Original friendly animated characters made for AIO Avatars.",
+      "creditUrl": "https://github.com/miraclx/aio-avatars",
+      "items": [
+        {
+          "id": "mochi-peach",
+          "name": "Mochi · Peach",
+          "category": "mochi",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-mochi-peach.gif",
+          "file": "pal-mochi-peach.gif"
+        },
+        {
+          "id": "mochi-mint",
+          "name": "Mochi · Mint",
+          "category": "mochi",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-mochi-mint.gif",
+          "file": "pal-mochi-mint.gif"
+        },
+        {
+          "id": "mochi-sky",
+          "name": "Mochi · Sky",
+          "category": "mochi",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-mochi-sky.gif",
+          "file": "pal-mochi-sky.gif"
+        },
+        {
+          "id": "mochi-butter",
+          "name": "Mochi · Butter",
+          "category": "mochi",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-mochi-butter.gif",
+          "file": "pal-mochi-butter.gif"
+        },
+        {
+          "id": "mochi-lilac",
+          "name": "Mochi · Lilac",
+          "category": "mochi",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-mochi-lilac.gif",
+          "file": "pal-mochi-lilac.gif"
+        },
+        {
+          "id": "cloud-peach",
+          "name": "Cloud · Peach",
+          "category": "cloud",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cloud-peach.gif",
+          "file": "pal-cloud-peach.gif"
+        },
+        {
+          "id": "cloud-mint",
+          "name": "Cloud · Mint",
+          "category": "cloud",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cloud-mint.gif",
+          "file": "pal-cloud-mint.gif"
+        },
+        {
+          "id": "cloud-sky",
+          "name": "Cloud · Sky",
+          "category": "cloud",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cloud-sky.gif",
+          "file": "pal-cloud-sky.gif"
+        },
+        {
+          "id": "cloud-butter",
+          "name": "Cloud · Butter",
+          "category": "cloud",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cloud-butter.gif",
+          "file": "pal-cloud-butter.gif"
+        },
+        {
+          "id": "cloud-lilac",
+          "name": "Cloud · Lilac",
+          "category": "cloud",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cloud-lilac.gif",
+          "file": "pal-cloud-lilac.gif"
+        },
+        {
+          "id": "toast-peach",
+          "name": "Toast · Peach",
+          "category": "toast",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-toast-peach.gif",
+          "file": "pal-toast-peach.gif"
+        },
+        {
+          "id": "toast-mint",
+          "name": "Toast · Mint",
+          "category": "toast",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-toast-mint.gif",
+          "file": "pal-toast-mint.gif"
+        },
+        {
+          "id": "toast-sky",
+          "name": "Toast · Sky",
+          "category": "toast",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-toast-sky.gif",
+          "file": "pal-toast-sky.gif"
+        },
+        {
+          "id": "toast-butter",
+          "name": "Toast · Butter",
+          "category": "toast",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-toast-butter.gif",
+          "file": "pal-toast-butter.gif"
+        },
+        {
+          "id": "toast-lilac",
+          "name": "Toast · Lilac",
+          "category": "toast",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-toast-lilac.gif",
+          "file": "pal-toast-lilac.gif"
+        },
+        {
+          "id": "cat-peach",
+          "name": "Cat · Peach",
+          "category": "cat",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cat-peach.gif",
+          "file": "pal-cat-peach.gif"
+        },
+        {
+          "id": "cat-mint",
+          "name": "Cat · Mint",
+          "category": "cat",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cat-mint.gif",
+          "file": "pal-cat-mint.gif"
+        },
+        {
+          "id": "cat-sky",
+          "name": "Cat · Sky",
+          "category": "cat",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cat-sky.gif",
+          "file": "pal-cat-sky.gif"
+        },
+        {
+          "id": "cat-butter",
+          "name": "Cat · Butter",
+          "category": "cat",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cat-butter.gif",
+          "file": "pal-cat-butter.gif"
+        },
+        {
+          "id": "cat-lilac",
+          "name": "Cat · Lilac",
+          "category": "cat",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cat-lilac.gif",
+          "file": "pal-cat-lilac.gif"
+        },
+        {
+          "id": "bear-peach",
+          "name": "Bear · Peach",
+          "category": "bear",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-bear-peach.gif",
+          "file": "pal-bear-peach.gif"
+        },
+        {
+          "id": "bear-mint",
+          "name": "Bear · Mint",
+          "category": "bear",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-bear-mint.gif",
+          "file": "pal-bear-mint.gif"
+        },
+        {
+          "id": "bear-sky",
+          "name": "Bear · Sky",
+          "category": "bear",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-bear-sky.gif",
+          "file": "pal-bear-sky.gif"
+        },
+        {
+          "id": "bear-butter",
+          "name": "Bear · Butter",
+          "category": "bear",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-bear-butter.gif",
+          "file": "pal-bear-butter.gif"
+        },
+        {
+          "id": "bear-lilac",
+          "name": "Bear · Lilac",
+          "category": "bear",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-bear-lilac.gif",
+          "file": "pal-bear-lilac.gif"
+        },
+        {
+          "id": "star-peach",
+          "name": "Star · Peach",
+          "category": "star",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-star-peach.gif",
+          "file": "pal-star-peach.gif"
+        },
+        {
+          "id": "star-mint",
+          "name": "Star · Mint",
+          "category": "star",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-star-mint.gif",
+          "file": "pal-star-mint.gif"
+        },
+        {
+          "id": "star-sky",
+          "name": "Star · Sky",
+          "category": "star",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-star-sky.gif",
+          "file": "pal-star-sky.gif"
+        },
+        {
+          "id": "star-butter",
+          "name": "Star · Butter",
+          "category": "star",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-star-butter.gif",
+          "file": "pal-star-butter.gif"
+        },
+        {
+          "id": "star-lilac",
+          "name": "Star · Lilac",
+          "category": "star",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-star-lilac.gif",
+          "file": "pal-star-lilac.gif"
+        },
+        {
+          "id": "heart-peach",
+          "name": "Heart · Peach",
+          "category": "heart",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-heart-peach.gif",
+          "file": "pal-heart-peach.gif"
+        },
+        {
+          "id": "heart-mint",
+          "name": "Heart · Mint",
+          "category": "heart",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-heart-mint.gif",
+          "file": "pal-heart-mint.gif"
+        },
+        {
+          "id": "heart-sky",
+          "name": "Heart · Sky",
+          "category": "heart",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-heart-sky.gif",
+          "file": "pal-heart-sky.gif"
+        },
+        {
+          "id": "heart-butter",
+          "name": "Heart · Butter",
+          "category": "heart",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-heart-butter.gif",
+          "file": "pal-heart-butter.gif"
+        },
+        {
+          "id": "heart-lilac",
+          "name": "Heart · Lilac",
+          "category": "heart",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-heart-lilac.gif",
+          "file": "pal-heart-lilac.gif"
+        },
+        {
+          "id": "flower-peach",
+          "name": "Flower · Peach",
+          "category": "flower",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-flower-peach.gif",
+          "file": "pal-flower-peach.gif"
+        },
+        {
+          "id": "flower-mint",
+          "name": "Flower · Mint",
+          "category": "flower",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-flower-mint.gif",
+          "file": "pal-flower-mint.gif"
+        },
+        {
+          "id": "flower-sky",
+          "name": "Flower · Sky",
+          "category": "flower",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-flower-sky.gif",
+          "file": "pal-flower-sky.gif"
+        },
+        {
+          "id": "flower-butter",
+          "name": "Flower · Butter",
+          "category": "flower",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-flower-butter.gif",
+          "file": "pal-flower-butter.gif"
+        },
+        {
+          "id": "flower-lilac",
+          "name": "Flower · Lilac",
+          "category": "flower",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-flower-lilac.gif",
+          "file": "pal-flower-lilac.gif"
+        },
+        {
+          "id": "drop-peach",
+          "name": "Drop · Peach",
+          "category": "drop",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-drop-peach.gif",
+          "file": "pal-drop-peach.gif"
+        },
+        {
+          "id": "drop-mint",
+          "name": "Drop · Mint",
+          "category": "drop",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-drop-mint.gif",
+          "file": "pal-drop-mint.gif"
+        },
+        {
+          "id": "drop-sky",
+          "name": "Drop · Sky",
+          "category": "drop",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-drop-sky.gif",
+          "file": "pal-drop-sky.gif"
+        },
+        {
+          "id": "drop-butter",
+          "name": "Drop · Butter",
+          "category": "drop",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-drop-butter.gif",
+          "file": "pal-drop-butter.gif"
+        },
+        {
+          "id": "drop-lilac",
+          "name": "Drop · Lilac",
+          "category": "drop",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-drop-lilac.gif",
+          "file": "pal-drop-lilac.gif"
+        },
+        {
+          "id": "cup-peach",
+          "name": "Cup · Peach",
+          "category": "cup",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cup-peach.gif",
+          "file": "pal-cup-peach.gif"
+        },
+        {
+          "id": "cup-mint",
+          "name": "Cup · Mint",
+          "category": "cup",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cup-mint.gif",
+          "file": "pal-cup-mint.gif"
+        },
+        {
+          "id": "cup-sky",
+          "name": "Cup · Sky",
+          "category": "cup",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cup-sky.gif",
+          "file": "pal-cup-sky.gif"
+        },
+        {
+          "id": "cup-butter",
+          "name": "Cup · Butter",
+          "category": "cup",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cup-butter.gif",
+          "file": "pal-cup-butter.gif"
+        },
+        {
+          "id": "cup-lilac",
+          "name": "Cup · Lilac",
+          "category": "cup",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-cup-lilac.gif",
+          "file": "pal-cup-lilac.gif"
+        },
+        {
+          "id": "planet-peach",
+          "name": "Planet · Peach",
+          "category": "planet",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-planet-peach.gif",
+          "file": "pal-planet-peach.gif"
+        },
+        {
+          "id": "planet-mint",
+          "name": "Planet · Mint",
+          "category": "planet",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-planet-mint.gif",
+          "file": "pal-planet-mint.gif"
+        },
+        {
+          "id": "planet-sky",
+          "name": "Planet · Sky",
+          "category": "planet",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-planet-sky.gif",
+          "file": "pal-planet-sky.gif"
+        },
+        {
+          "id": "planet-butter",
+          "name": "Planet · Butter",
+          "category": "planet",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-planet-butter.gif",
+          "file": "pal-planet-butter.gif"
+        },
+        {
+          "id": "planet-lilac",
+          "name": "Planet · Lilac",
+          "category": "planet",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-planet-lilac.gif",
+          "file": "pal-planet-lilac.gif"
+        },
+        {
+          "id": "pebble-peach",
+          "name": "Pebble · Peach",
+          "category": "pebble",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-pebble-peach.gif",
+          "file": "pal-pebble-peach.gif"
+        },
+        {
+          "id": "pebble-mint",
+          "name": "Pebble · Mint",
+          "category": "pebble",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-pebble-mint.gif",
+          "file": "pal-pebble-mint.gif"
+        },
+        {
+          "id": "pebble-sky",
+          "name": "Pebble · Sky",
+          "category": "pebble",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-pebble-sky.gif",
+          "file": "pal-pebble-sky.gif"
+        },
+        {
+          "id": "pebble-butter",
+          "name": "Pebble · Butter",
+          "category": "pebble",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-pebble-butter.gif",
+          "file": "pal-pebble-butter.gif"
+        },
+        {
+          "id": "pebble-lilac",
+          "name": "Pebble · Lilac",
+          "category": "pebble",
+          "url": "https://aio-avatars.miraclx.workers.dev/pals/pal-pebble-lilac.gif",
+          "file": "pal-pebble-lilac.gif"
+        }
+      ]
+    }
+  ]
+}

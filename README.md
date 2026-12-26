@@ -1,8 +1,8 @@
 # AIO Avatars
 
-Profile pictures for everyone on your [AIOHub](https://github.com/miraclx/aiohub): 100 packs and 3,643 pictures, from
-Nuvio's artwork, community brand avatars and DiceBear's styles, including animated GIFs for DiceBear Animated and an
-optional Bloub Animated pack. Browse them at
+Profile pictures for everyone on your [AIOHub](https://github.com/miraclx/aiohub): 101 packs and 3,703 pictures, from
+Nuvio's artwork, community brand avatars, DiceBear's styles and Pals, including animated GIFs for DiceBear Animated and
+Pals. Browse them at
 [aio-avatars.miraclx.workers.dev](https://aio-avatars.miraclx.workers.dev/).
 
 ## Use it
@@ -61,21 +61,23 @@ Picture links must be https. `shape` is `circle` or `square`, and `category` gro
 
 ## Optional Bloub Animated pack
 
-`public/bloub/packs.json` is a separate, optional source for AIOHub with two packs
-from Bloub's flat MIT bot (14 shapes x 12 colours, expressions rotating through the
-catalogue):
-
-- **Bloub Animated**: 168 idle loops, 192 px transparent, 60 frames at 20 fps, 3 s.
-- **Bloub Motion**: 168 active loops, 160 px transparent, 53 frames at 12 fps, 4.4 s
-  cycling through wink, play and orbit states with body morphs and orbit rings.
-
-Add `https://aio-avatars.miraclx.workers.dev/bloub/packs.json` under
+`public/bloub/packs.json` is a separate, optional source for AIOHub with the idle
+Bloub Animated pack from Bloub's flat MIT bot (14 shapes x 12 colours, expressions
+rotating through the catalogue): 168 loops, 192 px transparent, 60 frames at 20 fps,
+3 s. Add `https://aio-avatars.miraclx.workers.dev/bloub/packs.json` under
 **Hub -> General -> Avatar packs**, or leave it out. It is not in the default
-gallery. GIF loads as an ordinary image in browsers and native players; loaders
-that do not animate GIFs still show the first frame. The manifest is under
-`public/bloub/`, with Bloub's licence and credit and `LICENSE-BLOUB.txt`. Generated
-GIFs are deployment artifacts and are not kept in git. Only the flat `BloubBot`
-output is used; the noncommercial plush and OpenBot entries are not included.
+gallery. The manifest is under `public/bloub/`, with Bloub's licence and credit and
+`LICENSE-BLOUB.txt`. Generated GIFs are deployment artifacts and are not kept in
+git. Only the flat `BloubBot` output is used; the noncommercial plush and OpenBot
+entries are not included.
+
+## Pals
+
+The default gallery starts with **Pals**, 60 original friendly animated GIFs made
+for AIO Avatars (12 shapes x 5 pastel palettes). Each is an opaque 192 px circular
+tile with a gentle bob, slight tilt, blink and glance, drawn so the circle crops
+cleanly in every player. Assets are under `public/pals/` and the manifest is
+`public/pals/packs.json`; the GIFs are deployment artifacts and are not kept in git.
 
 ## Run your own copy
 
