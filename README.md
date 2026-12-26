@@ -28,7 +28,7 @@ $ curl -s https://aio-avatars.miraclx.workers.dev/packs.json | jq '.packs[0] | {
 ```
 
 Most pictures link to where their artist publishes them. The 22 DiceBear Animated packs are pre-rendered GIFs hosted
-here (128 px, 30 frames at 15 fps, 2 second loops), so they load and animate in apps that cannot animate SVG. The
+here (192 px, 30 frames at 15 fps, 2 second loops), so they load and animate in apps that cannot animate SVG. The
 optional Bloub Animated pack is hosted here too. Each pack carries its source's credit and license in
 `public/data.json`; DiceBear Animated styles are CC0 1.0.
 
