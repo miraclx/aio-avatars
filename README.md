@@ -1,8 +1,8 @@
 # AIO Avatars
 
-Profile pictures for everyone on your [AIOHub](https://github.com/miraclx/aiohub): 101 packs and 3,703 pictures, from
-Nuvio's artwork, community brand avatars, DiceBear's styles and Pals, including animated GIFs for DiceBear Animated and
-Pals. Browse them at
+Profile pictures for everyone on your [AIOHub](https://github.com/miraclx/aiohub): 100 packs and 3,643 pictures, from
+Nuvio's artwork, community brand avatars and DiceBear's styles, including animated GIFs for DiceBear Animated and an
+optional Bloub Animated pack. Browse them at
 [aio-avatars.miraclx.workers.dev](https://aio-avatars.miraclx.workers.dev/).
 
 ## Use it
@@ -70,14 +70,6 @@ gallery. The manifest is under `public/bloub/`, with Bloub's licence and credit 
 `LICENSE-BLOUB.txt`. Generated GIFs are deployment artifacts and are not kept in
 git. Only the flat `BloubBot` output is used; the noncommercial plush and OpenBot
 entries are not included.
-
-## Pals
-
-The default gallery starts with **Pals**, 60 original friendly animated GIFs made
-for AIO Avatars (12 shapes x 5 pastel palettes). Each is an opaque 192 px circular
-tile with a gentle bob, slight tilt, blink and glance, drawn so the circle crops
-cleanly in every player. Assets are under `public/pals/` and the manifest is
-`public/pals/packs.json`; the GIFs are deployment artifacts and are not kept in git.
 
 ## Run your own copy
 
