@@ -1,9 +1,8 @@
 # AIO Avatars
 
 Profile pictures for everyone on your [AIOHub](https://github.com/miraclx/aiohub): 100 packs and 3,643 pictures, from
-Nuvio's artwork, community brand avatars and DiceBear's styles, including animated GIFs for DiceBear Animated and an
-optional Bloub Animated pack. Browse them at
-[aio-avatars.miraclx.workers.dev](https://aio-avatars.miraclx.workers.dev/).
+Nuvio's artwork, community brand avatars and DiceBear's styles, including animated GIFs for DiceBear Animated. Browse
+them at [aio-avatars.miraclx.workers.dev](https://aio-avatars.miraclx.workers.dev/).
 
 ## Use it
 
@@ -28,9 +27,8 @@ $ curl -s https://aio-avatars.miraclx.workers.dev/packs.json | jq '.packs[0] | {
 ```
 
 Most pictures link to where their artist publishes them. The 22 DiceBear Animated packs are pre-rendered GIFs hosted
-here (192 px, 30 frames at 15 fps, 2 second loops), so they load and animate in apps that cannot animate SVG. The
-optional Bloub Animated pack is hosted here too. Each pack carries its source's credit and license in
-`public/data.json`; DiceBear Animated styles are CC0 1.0.
+here (192 px, 30 frames at 15 fps, 2 second loops), so they load and animate in apps that cannot animate SVG. Each pack
+carries its source's credit and license in `public/data.json`; DiceBear Animated styles are CC0 1.0.
 
 ## Add your own pack
 
@@ -58,18 +56,6 @@ show beside these.
 ```
 
 Picture links must be https. `shape` is `circle` or `square`, and `category` groups the pictures inside a pack.
-
-## Optional Bloub Animated pack
-
-`public/bloub/packs.json` is a separate, optional source for AIOHub with the idle
-Bloub Animated pack from Bloub's flat MIT bot (14 shapes x 12 colours, expressions
-rotating through the catalogue): 168 loops, 192 px transparent, 60 frames at 20 fps,
-3 s. Add `https://aio-avatars.miraclx.workers.dev/bloub/packs.json` under
-**Hub -> General -> Avatar packs**, or leave it out. It is not in the default
-gallery. The manifest is under `public/bloub/`, with Bloub's licence and credit and
-`LICENSE-BLOUB.txt`. Generated GIFs are deployment artifacts and are not kept in
-git. Only the flat `BloubBot` output is used; the noncommercial plush and OpenBot
-entries are not included.
 
 ## Run your own copy
 
