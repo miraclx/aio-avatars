@@ -1,7 +1,8 @@
 # AIO Avatars
 
 Profile pictures for everyone on your [AIOHub](https://github.com/miraclx/aiohub): 100 packs and 3,643 pictures, from
-Nuvio's artwork, community brand avatars and DiceBear's styles. Browse them at
+Nuvio's artwork, community brand avatars and DiceBear's styles, including animated GIFs for DiceBear Animated and an
+optional Bloub Animated pack. Browse them at
 [aio-avatars.miraclx.workers.dev](https://aio-avatars.miraclx.workers.dev/).
 
 ## Use it
@@ -26,7 +27,10 @@ $ curl -s https://aio-avatars.miraclx.workers.dev/packs.json | jq '.packs[0] | {
 }
 ```
 
-Every picture is a link to where its artist publishes it. This site lists them and stores none.
+Most pictures link to where their artist publishes them. The 22 DiceBear Animated packs are pre-rendered GIFs hosted
+here (128 px, 30 frames at 15 fps, 2 second loops), so they load and animate in apps that cannot animate SVG. The
+optional Bloub Animated pack is hosted here too. Each pack carries its source's credit and license in
+`public/data.json`; DiceBear Animated styles are CC0 1.0.
 
 ## Add your own pack
 
