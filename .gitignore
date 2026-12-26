@@ -4,3 +4,4 @@ node_modules/
 # Generated animated packs: rebuild locally before deploy; not kept in git.
 public/bloub/*.gif
 public/dicebear-animated/*.gif
+public/bloub/motion/*.gif

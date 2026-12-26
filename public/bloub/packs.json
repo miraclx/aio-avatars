@@ -1187,6 +1187,1193 @@
           "file": "bloub-poulpe-creme.gif"
         }
       ]
+    },
+    {
+      "id": "bloub-motion",
+      "name": "Bloub Motion",
+      "shape": "circle",
+      "source": "Bloub",
+      "credit": "Bloub flat bot by Jérémy Perret",
+      "creditUrl": "https://github.com/NorbertBodziony/bloub",
+      "license": "MIT",
+      "items": [
+        {
+          "id": "cercle-encre-motion",
+          "name": "Cercle · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-cercle-encre.gif",
+          "category": "cercle",
+          "file": "bloub-motion-cercle-encre.gif"
+        },
+        {
+          "id": "cercle-brun-motion",
+          "name": "Cercle · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-cercle-brun.gif",
+          "category": "cercle",
+          "file": "bloub-motion-cercle-brun.gif"
+        },
+        {
+          "id": "cercle-rouge-motion",
+          "name": "Cercle · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-cercle-rouge.gif",
+          "category": "cercle",
+          "file": "bloub-motion-cercle-rouge.gif"
+        },
+        {
+          "id": "cercle-orange-motion",
+          "name": "Cercle · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-cercle-orange.gif",
+          "category": "cercle",
+          "file": "bloub-motion-cercle-orange.gif"
+        },
+        {
+          "id": "cercle-ambre-motion",
+          "name": "Cercle · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-cercle-ambre.gif",
+          "category": "cercle",
+          "file": "bloub-motion-cercle-ambre.gif"
+        },
+        {
+          "id": "cercle-vert-motion",
+          "name": "Cercle · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-cercle-vert.gif",
+          "category": "cercle",
+          "file": "bloub-motion-cercle-vert.gif"
+        },
+        {
+          "id": "cercle-turquoise-motion",
+          "name": "Cercle · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-cercle-turquoise.gif",
+          "category": "cercle",
+          "file": "bloub-motion-cercle-turquoise.gif"
+        },
+        {
+          "id": "cercle-bleu-motion",
+          "name": "Cercle · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-cercle-bleu.gif",
+          "category": "cercle",
+          "file": "bloub-motion-cercle-bleu.gif"
+        },
+        {
+          "id": "cercle-violet-motion",
+          "name": "Cercle · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-cercle-violet.gif",
+          "category": "cercle",
+          "file": "bloub-motion-cercle-violet.gif"
+        },
+        {
+          "id": "cercle-rose-motion",
+          "name": "Cercle · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-cercle-rose.gif",
+          "category": "cercle",
+          "file": "bloub-motion-cercle-rose.gif"
+        },
+        {
+          "id": "cercle-gris-motion",
+          "name": "Cercle · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-cercle-gris.gif",
+          "category": "cercle",
+          "file": "bloub-motion-cercle-gris.gif"
+        },
+        {
+          "id": "cercle-creme-motion",
+          "name": "Cercle · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-cercle-creme.gif",
+          "category": "cercle",
+          "file": "bloub-motion-cercle-creme.gif"
+        },
+        {
+          "id": "galet-encre-motion",
+          "name": "Galet · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-galet-encre.gif",
+          "category": "galet",
+          "file": "bloub-motion-galet-encre.gif"
+        },
+        {
+          "id": "galet-brun-motion",
+          "name": "Galet · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-galet-brun.gif",
+          "category": "galet",
+          "file": "bloub-motion-galet-brun.gif"
+        },
+        {
+          "id": "galet-rouge-motion",
+          "name": "Galet · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-galet-rouge.gif",
+          "category": "galet",
+          "file": "bloub-motion-galet-rouge.gif"
+        },
+        {
+          "id": "galet-orange-motion",
+          "name": "Galet · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-galet-orange.gif",
+          "category": "galet",
+          "file": "bloub-motion-galet-orange.gif"
+        },
+        {
+          "id": "galet-ambre-motion",
+          "name": "Galet · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-galet-ambre.gif",
+          "category": "galet",
+          "file": "bloub-motion-galet-ambre.gif"
+        },
+        {
+          "id": "galet-vert-motion",
+          "name": "Galet · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-galet-vert.gif",
+          "category": "galet",
+          "file": "bloub-motion-galet-vert.gif"
+        },
+        {
+          "id": "galet-turquoise-motion",
+          "name": "Galet · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-galet-turquoise.gif",
+          "category": "galet",
+          "file": "bloub-motion-galet-turquoise.gif"
+        },
+        {
+          "id": "galet-bleu-motion",
+          "name": "Galet · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-galet-bleu.gif",
+          "category": "galet",
+          "file": "bloub-motion-galet-bleu.gif"
+        },
+        {
+          "id": "galet-violet-motion",
+          "name": "Galet · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-galet-violet.gif",
+          "category": "galet",
+          "file": "bloub-motion-galet-violet.gif"
+        },
+        {
+          "id": "galet-rose-motion",
+          "name": "Galet · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-galet-rose.gif",
+          "category": "galet",
+          "file": "bloub-motion-galet-rose.gif"
+        },
+        {
+          "id": "galet-gris-motion",
+          "name": "Galet · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-galet-gris.gif",
+          "category": "galet",
+          "file": "bloub-motion-galet-gris.gif"
+        },
+        {
+          "id": "galet-creme-motion",
+          "name": "Galet · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-galet-creme.gif",
+          "category": "galet",
+          "file": "bloub-motion-galet-creme.gif"
+        },
+        {
+          "id": "squircle-encre-motion",
+          "name": "Squircle · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-squircle-encre.gif",
+          "category": "squircle",
+          "file": "bloub-motion-squircle-encre.gif"
+        },
+        {
+          "id": "squircle-brun-motion",
+          "name": "Squircle · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-squircle-brun.gif",
+          "category": "squircle",
+          "file": "bloub-motion-squircle-brun.gif"
+        },
+        {
+          "id": "squircle-rouge-motion",
+          "name": "Squircle · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-squircle-rouge.gif",
+          "category": "squircle",
+          "file": "bloub-motion-squircle-rouge.gif"
+        },
+        {
+          "id": "squircle-orange-motion",
+          "name": "Squircle · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-squircle-orange.gif",
+          "category": "squircle",
+          "file": "bloub-motion-squircle-orange.gif"
+        },
+        {
+          "id": "squircle-ambre-motion",
+          "name": "Squircle · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-squircle-ambre.gif",
+          "category": "squircle",
+          "file": "bloub-motion-squircle-ambre.gif"
+        },
+        {
+          "id": "squircle-vert-motion",
+          "name": "Squircle · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-squircle-vert.gif",
+          "category": "squircle",
+          "file": "bloub-motion-squircle-vert.gif"
+        },
+        {
+          "id": "squircle-turquoise-motion",
+          "name": "Squircle · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-squircle-turquoise.gif",
+          "category": "squircle",
+          "file": "bloub-motion-squircle-turquoise.gif"
+        },
+        {
+          "id": "squircle-bleu-motion",
+          "name": "Squircle · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-squircle-bleu.gif",
+          "category": "squircle",
+          "file": "bloub-motion-squircle-bleu.gif"
+        },
+        {
+          "id": "squircle-violet-motion",
+          "name": "Squircle · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-squircle-violet.gif",
+          "category": "squircle",
+          "file": "bloub-motion-squircle-violet.gif"
+        },
+        {
+          "id": "squircle-rose-motion",
+          "name": "Squircle · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-squircle-rose.gif",
+          "category": "squircle",
+          "file": "bloub-motion-squircle-rose.gif"
+        },
+        {
+          "id": "squircle-gris-motion",
+          "name": "Squircle · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-squircle-gris.gif",
+          "category": "squircle",
+          "file": "bloub-motion-squircle-gris.gif"
+        },
+        {
+          "id": "squircle-creme-motion",
+          "name": "Squircle · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-squircle-creme.gif",
+          "category": "squircle",
+          "file": "bloub-motion-squircle-creme.gif"
+        },
+        {
+          "id": "capsule-encre-motion",
+          "name": "Capsule · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-capsule-encre.gif",
+          "category": "capsule",
+          "file": "bloub-motion-capsule-encre.gif"
+        },
+        {
+          "id": "capsule-brun-motion",
+          "name": "Capsule · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-capsule-brun.gif",
+          "category": "capsule",
+          "file": "bloub-motion-capsule-brun.gif"
+        },
+        {
+          "id": "capsule-rouge-motion",
+          "name": "Capsule · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-capsule-rouge.gif",
+          "category": "capsule",
+          "file": "bloub-motion-capsule-rouge.gif"
+        },
+        {
+          "id": "capsule-orange-motion",
+          "name": "Capsule · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-capsule-orange.gif",
+          "category": "capsule",
+          "file": "bloub-motion-capsule-orange.gif"
+        },
+        {
+          "id": "capsule-ambre-motion",
+          "name": "Capsule · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-capsule-ambre.gif",
+          "category": "capsule",
+          "file": "bloub-motion-capsule-ambre.gif"
+        },
+        {
+          "id": "capsule-vert-motion",
+          "name": "Capsule · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-capsule-vert.gif",
+          "category": "capsule",
+          "file": "bloub-motion-capsule-vert.gif"
+        },
+        {
+          "id": "capsule-turquoise-motion",
+          "name": "Capsule · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-capsule-turquoise.gif",
+          "category": "capsule",
+          "file": "bloub-motion-capsule-turquoise.gif"
+        },
+        {
+          "id": "capsule-bleu-motion",
+          "name": "Capsule · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-capsule-bleu.gif",
+          "category": "capsule",
+          "file": "bloub-motion-capsule-bleu.gif"
+        },
+        {
+          "id": "capsule-violet-motion",
+          "name": "Capsule · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-capsule-violet.gif",
+          "category": "capsule",
+          "file": "bloub-motion-capsule-violet.gif"
+        },
+        {
+          "id": "capsule-rose-motion",
+          "name": "Capsule · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-capsule-rose.gif",
+          "category": "capsule",
+          "file": "bloub-motion-capsule-rose.gif"
+        },
+        {
+          "id": "capsule-gris-motion",
+          "name": "Capsule · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-capsule-gris.gif",
+          "category": "capsule",
+          "file": "bloub-motion-capsule-gris.gif"
+        },
+        {
+          "id": "capsule-creme-motion",
+          "name": "Capsule · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-capsule-creme.gif",
+          "category": "capsule",
+          "file": "bloub-motion-capsule-creme.gif"
+        },
+        {
+          "id": "triangle-encre-motion",
+          "name": "Triangle · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-triangle-encre.gif",
+          "category": "triangle",
+          "file": "bloub-motion-triangle-encre.gif"
+        },
+        {
+          "id": "triangle-brun-motion",
+          "name": "Triangle · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-triangle-brun.gif",
+          "category": "triangle",
+          "file": "bloub-motion-triangle-brun.gif"
+        },
+        {
+          "id": "triangle-rouge-motion",
+          "name": "Triangle · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-triangle-rouge.gif",
+          "category": "triangle",
+          "file": "bloub-motion-triangle-rouge.gif"
+        },
+        {
+          "id": "triangle-orange-motion",
+          "name": "Triangle · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-triangle-orange.gif",
+          "category": "triangle",
+          "file": "bloub-motion-triangle-orange.gif"
+        },
+        {
+          "id": "triangle-ambre-motion",
+          "name": "Triangle · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-triangle-ambre.gif",
+          "category": "triangle",
+          "file": "bloub-motion-triangle-ambre.gif"
+        },
+        {
+          "id": "triangle-vert-motion",
+          "name": "Triangle · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-triangle-vert.gif",
+          "category": "triangle",
+          "file": "bloub-motion-triangle-vert.gif"
+        },
+        {
+          "id": "triangle-turquoise-motion",
+          "name": "Triangle · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-triangle-turquoise.gif",
+          "category": "triangle",
+          "file": "bloub-motion-triangle-turquoise.gif"
+        },
+        {
+          "id": "triangle-bleu-motion",
+          "name": "Triangle · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-triangle-bleu.gif",
+          "category": "triangle",
+          "file": "bloub-motion-triangle-bleu.gif"
+        },
+        {
+          "id": "triangle-violet-motion",
+          "name": "Triangle · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-triangle-violet.gif",
+          "category": "triangle",
+          "file": "bloub-motion-triangle-violet.gif"
+        },
+        {
+          "id": "triangle-rose-motion",
+          "name": "Triangle · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-triangle-rose.gif",
+          "category": "triangle",
+          "file": "bloub-motion-triangle-rose.gif"
+        },
+        {
+          "id": "triangle-gris-motion",
+          "name": "Triangle · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-triangle-gris.gif",
+          "category": "triangle",
+          "file": "bloub-motion-triangle-gris.gif"
+        },
+        {
+          "id": "triangle-creme-motion",
+          "name": "Triangle · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-triangle-creme.gif",
+          "category": "triangle",
+          "file": "bloub-motion-triangle-creme.gif"
+        },
+        {
+          "id": "hexagone-encre-motion",
+          "name": "Hexagone · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-hexagone-encre.gif",
+          "category": "hexagone",
+          "file": "bloub-motion-hexagone-encre.gif"
+        },
+        {
+          "id": "hexagone-brun-motion",
+          "name": "Hexagone · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-hexagone-brun.gif",
+          "category": "hexagone",
+          "file": "bloub-motion-hexagone-brun.gif"
+        },
+        {
+          "id": "hexagone-rouge-motion",
+          "name": "Hexagone · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-hexagone-rouge.gif",
+          "category": "hexagone",
+          "file": "bloub-motion-hexagone-rouge.gif"
+        },
+        {
+          "id": "hexagone-orange-motion",
+          "name": "Hexagone · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-hexagone-orange.gif",
+          "category": "hexagone",
+          "file": "bloub-motion-hexagone-orange.gif"
+        },
+        {
+          "id": "hexagone-ambre-motion",
+          "name": "Hexagone · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-hexagone-ambre.gif",
+          "category": "hexagone",
+          "file": "bloub-motion-hexagone-ambre.gif"
+        },
+        {
+          "id": "hexagone-vert-motion",
+          "name": "Hexagone · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-hexagone-vert.gif",
+          "category": "hexagone",
+          "file": "bloub-motion-hexagone-vert.gif"
+        },
+        {
+          "id": "hexagone-turquoise-motion",
+          "name": "Hexagone · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-hexagone-turquoise.gif",
+          "category": "hexagone",
+          "file": "bloub-motion-hexagone-turquoise.gif"
+        },
+        {
+          "id": "hexagone-bleu-motion",
+          "name": "Hexagone · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-hexagone-bleu.gif",
+          "category": "hexagone",
+          "file": "bloub-motion-hexagone-bleu.gif"
+        },
+        {
+          "id": "hexagone-violet-motion",
+          "name": "Hexagone · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-hexagone-violet.gif",
+          "category": "hexagone",
+          "file": "bloub-motion-hexagone-violet.gif"
+        },
+        {
+          "id": "hexagone-rose-motion",
+          "name": "Hexagone · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-hexagone-rose.gif",
+          "category": "hexagone",
+          "file": "bloub-motion-hexagone-rose.gif"
+        },
+        {
+          "id": "hexagone-gris-motion",
+          "name": "Hexagone · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-hexagone-gris.gif",
+          "category": "hexagone",
+          "file": "bloub-motion-hexagone-gris.gif"
+        },
+        {
+          "id": "hexagone-creme-motion",
+          "name": "Hexagone · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-hexagone-creme.gif",
+          "category": "hexagone",
+          "file": "bloub-motion-hexagone-creme.gif"
+        },
+        {
+          "id": "nuage-encre-motion",
+          "name": "Nuage · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-nuage-encre.gif",
+          "category": "nuage",
+          "file": "bloub-motion-nuage-encre.gif"
+        },
+        {
+          "id": "nuage-brun-motion",
+          "name": "Nuage · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-nuage-brun.gif",
+          "category": "nuage",
+          "file": "bloub-motion-nuage-brun.gif"
+        },
+        {
+          "id": "nuage-rouge-motion",
+          "name": "Nuage · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-nuage-rouge.gif",
+          "category": "nuage",
+          "file": "bloub-motion-nuage-rouge.gif"
+        },
+        {
+          "id": "nuage-orange-motion",
+          "name": "Nuage · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-nuage-orange.gif",
+          "category": "nuage",
+          "file": "bloub-motion-nuage-orange.gif"
+        },
+        {
+          "id": "nuage-ambre-motion",
+          "name": "Nuage · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-nuage-ambre.gif",
+          "category": "nuage",
+          "file": "bloub-motion-nuage-ambre.gif"
+        },
+        {
+          "id": "nuage-vert-motion",
+          "name": "Nuage · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-nuage-vert.gif",
+          "category": "nuage",
+          "file": "bloub-motion-nuage-vert.gif"
+        },
+        {
+          "id": "nuage-turquoise-motion",
+          "name": "Nuage · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-nuage-turquoise.gif",
+          "category": "nuage",
+          "file": "bloub-motion-nuage-turquoise.gif"
+        },
+        {
+          "id": "nuage-bleu-motion",
+          "name": "Nuage · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-nuage-bleu.gif",
+          "category": "nuage",
+          "file": "bloub-motion-nuage-bleu.gif"
+        },
+        {
+          "id": "nuage-violet-motion",
+          "name": "Nuage · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-nuage-violet.gif",
+          "category": "nuage",
+          "file": "bloub-motion-nuage-violet.gif"
+        },
+        {
+          "id": "nuage-rose-motion",
+          "name": "Nuage · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-nuage-rose.gif",
+          "category": "nuage",
+          "file": "bloub-motion-nuage-rose.gif"
+        },
+        {
+          "id": "nuage-gris-motion",
+          "name": "Nuage · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-nuage-gris.gif",
+          "category": "nuage",
+          "file": "bloub-motion-nuage-gris.gif"
+        },
+        {
+          "id": "nuage-creme-motion",
+          "name": "Nuage · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-nuage-creme.gif",
+          "category": "nuage",
+          "file": "bloub-motion-nuage-creme.gif"
+        },
+        {
+          "id": "goutte-encre-motion",
+          "name": "Goutte · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-goutte-encre.gif",
+          "category": "goutte",
+          "file": "bloub-motion-goutte-encre.gif"
+        },
+        {
+          "id": "goutte-brun-motion",
+          "name": "Goutte · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-goutte-brun.gif",
+          "category": "goutte",
+          "file": "bloub-motion-goutte-brun.gif"
+        },
+        {
+          "id": "goutte-rouge-motion",
+          "name": "Goutte · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-goutte-rouge.gif",
+          "category": "goutte",
+          "file": "bloub-motion-goutte-rouge.gif"
+        },
+        {
+          "id": "goutte-orange-motion",
+          "name": "Goutte · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-goutte-orange.gif",
+          "category": "goutte",
+          "file": "bloub-motion-goutte-orange.gif"
+        },
+        {
+          "id": "goutte-ambre-motion",
+          "name": "Goutte · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-goutte-ambre.gif",
+          "category": "goutte",
+          "file": "bloub-motion-goutte-ambre.gif"
+        },
+        {
+          "id": "goutte-vert-motion",
+          "name": "Goutte · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-goutte-vert.gif",
+          "category": "goutte",
+          "file": "bloub-motion-goutte-vert.gif"
+        },
+        {
+          "id": "goutte-turquoise-motion",
+          "name": "Goutte · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-goutte-turquoise.gif",
+          "category": "goutte",
+          "file": "bloub-motion-goutte-turquoise.gif"
+        },
+        {
+          "id": "goutte-bleu-motion",
+          "name": "Goutte · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-goutte-bleu.gif",
+          "category": "goutte",
+          "file": "bloub-motion-goutte-bleu.gif"
+        },
+        {
+          "id": "goutte-violet-motion",
+          "name": "Goutte · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-goutte-violet.gif",
+          "category": "goutte",
+          "file": "bloub-motion-goutte-violet.gif"
+        },
+        {
+          "id": "goutte-rose-motion",
+          "name": "Goutte · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-goutte-rose.gif",
+          "category": "goutte",
+          "file": "bloub-motion-goutte-rose.gif"
+        },
+        {
+          "id": "goutte-gris-motion",
+          "name": "Goutte · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-goutte-gris.gif",
+          "category": "goutte",
+          "file": "bloub-motion-goutte-gris.gif"
+        },
+        {
+          "id": "goutte-creme-motion",
+          "name": "Goutte · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-goutte-creme.gif",
+          "category": "goutte",
+          "file": "bloub-motion-goutte-creme.gif"
+        },
+        {
+          "id": "carre-encre-motion",
+          "name": "Carre · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-carre-encre.gif",
+          "category": "carre",
+          "file": "bloub-motion-carre-encre.gif"
+        },
+        {
+          "id": "carre-brun-motion",
+          "name": "Carre · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-carre-brun.gif",
+          "category": "carre",
+          "file": "bloub-motion-carre-brun.gif"
+        },
+        {
+          "id": "carre-rouge-motion",
+          "name": "Carre · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-carre-rouge.gif",
+          "category": "carre",
+          "file": "bloub-motion-carre-rouge.gif"
+        },
+        {
+          "id": "carre-orange-motion",
+          "name": "Carre · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-carre-orange.gif",
+          "category": "carre",
+          "file": "bloub-motion-carre-orange.gif"
+        },
+        {
+          "id": "carre-ambre-motion",
+          "name": "Carre · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-carre-ambre.gif",
+          "category": "carre",
+          "file": "bloub-motion-carre-ambre.gif"
+        },
+        {
+          "id": "carre-vert-motion",
+          "name": "Carre · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-carre-vert.gif",
+          "category": "carre",
+          "file": "bloub-motion-carre-vert.gif"
+        },
+        {
+          "id": "carre-turquoise-motion",
+          "name": "Carre · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-carre-turquoise.gif",
+          "category": "carre",
+          "file": "bloub-motion-carre-turquoise.gif"
+        },
+        {
+          "id": "carre-bleu-motion",
+          "name": "Carre · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-carre-bleu.gif",
+          "category": "carre",
+          "file": "bloub-motion-carre-bleu.gif"
+        },
+        {
+          "id": "carre-violet-motion",
+          "name": "Carre · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-carre-violet.gif",
+          "category": "carre",
+          "file": "bloub-motion-carre-violet.gif"
+        },
+        {
+          "id": "carre-rose-motion",
+          "name": "Carre · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-carre-rose.gif",
+          "category": "carre",
+          "file": "bloub-motion-carre-rose.gif"
+        },
+        {
+          "id": "carre-gris-motion",
+          "name": "Carre · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-carre-gris.gif",
+          "category": "carre",
+          "file": "bloub-motion-carre-gris.gif"
+        },
+        {
+          "id": "carre-creme-motion",
+          "name": "Carre · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-carre-creme.gif",
+          "category": "carre",
+          "file": "bloub-motion-carre-creme.gif"
+        },
+        {
+          "id": "losange-encre-motion",
+          "name": "Losange · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-losange-encre.gif",
+          "category": "losange",
+          "file": "bloub-motion-losange-encre.gif"
+        },
+        {
+          "id": "losange-brun-motion",
+          "name": "Losange · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-losange-brun.gif",
+          "category": "losange",
+          "file": "bloub-motion-losange-brun.gif"
+        },
+        {
+          "id": "losange-rouge-motion",
+          "name": "Losange · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-losange-rouge.gif",
+          "category": "losange",
+          "file": "bloub-motion-losange-rouge.gif"
+        },
+        {
+          "id": "losange-orange-motion",
+          "name": "Losange · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-losange-orange.gif",
+          "category": "losange",
+          "file": "bloub-motion-losange-orange.gif"
+        },
+        {
+          "id": "losange-ambre-motion",
+          "name": "Losange · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-losange-ambre.gif",
+          "category": "losange",
+          "file": "bloub-motion-losange-ambre.gif"
+        },
+        {
+          "id": "losange-vert-motion",
+          "name": "Losange · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-losange-vert.gif",
+          "category": "losange",
+          "file": "bloub-motion-losange-vert.gif"
+        },
+        {
+          "id": "losange-turquoise-motion",
+          "name": "Losange · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-losange-turquoise.gif",
+          "category": "losange",
+          "file": "bloub-motion-losange-turquoise.gif"
+        },
+        {
+          "id": "losange-bleu-motion",
+          "name": "Losange · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-losange-bleu.gif",
+          "category": "losange",
+          "file": "bloub-motion-losange-bleu.gif"
+        },
+        {
+          "id": "losange-violet-motion",
+          "name": "Losange · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-losange-violet.gif",
+          "category": "losange",
+          "file": "bloub-motion-losange-violet.gif"
+        },
+        {
+          "id": "losange-rose-motion",
+          "name": "Losange · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-losange-rose.gif",
+          "category": "losange",
+          "file": "bloub-motion-losange-rose.gif"
+        },
+        {
+          "id": "losange-gris-motion",
+          "name": "Losange · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-losange-gris.gif",
+          "category": "losange",
+          "file": "bloub-motion-losange-gris.gif"
+        },
+        {
+          "id": "losange-creme-motion",
+          "name": "Losange · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-losange-creme.gif",
+          "category": "losange",
+          "file": "bloub-motion-losange-creme.gif"
+        },
+        {
+          "id": "pentagone-encre-motion",
+          "name": "Pentagone · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-pentagone-encre.gif",
+          "category": "pentagone",
+          "file": "bloub-motion-pentagone-encre.gif"
+        },
+        {
+          "id": "pentagone-brun-motion",
+          "name": "Pentagone · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-pentagone-brun.gif",
+          "category": "pentagone",
+          "file": "bloub-motion-pentagone-brun.gif"
+        },
+        {
+          "id": "pentagone-rouge-motion",
+          "name": "Pentagone · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-pentagone-rouge.gif",
+          "category": "pentagone",
+          "file": "bloub-motion-pentagone-rouge.gif"
+        },
+        {
+          "id": "pentagone-orange-motion",
+          "name": "Pentagone · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-pentagone-orange.gif",
+          "category": "pentagone",
+          "file": "bloub-motion-pentagone-orange.gif"
+        },
+        {
+          "id": "pentagone-ambre-motion",
+          "name": "Pentagone · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-pentagone-ambre.gif",
+          "category": "pentagone",
+          "file": "bloub-motion-pentagone-ambre.gif"
+        },
+        {
+          "id": "pentagone-vert-motion",
+          "name": "Pentagone · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-pentagone-vert.gif",
+          "category": "pentagone",
+          "file": "bloub-motion-pentagone-vert.gif"
+        },
+        {
+          "id": "pentagone-turquoise-motion",
+          "name": "Pentagone · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-pentagone-turquoise.gif",
+          "category": "pentagone",
+          "file": "bloub-motion-pentagone-turquoise.gif"
+        },
+        {
+          "id": "pentagone-bleu-motion",
+          "name": "Pentagone · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-pentagone-bleu.gif",
+          "category": "pentagone",
+          "file": "bloub-motion-pentagone-bleu.gif"
+        },
+        {
+          "id": "pentagone-violet-motion",
+          "name": "Pentagone · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-pentagone-violet.gif",
+          "category": "pentagone",
+          "file": "bloub-motion-pentagone-violet.gif"
+        },
+        {
+          "id": "pentagone-rose-motion",
+          "name": "Pentagone · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-pentagone-rose.gif",
+          "category": "pentagone",
+          "file": "bloub-motion-pentagone-rose.gif"
+        },
+        {
+          "id": "pentagone-gris-motion",
+          "name": "Pentagone · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-pentagone-gris.gif",
+          "category": "pentagone",
+          "file": "bloub-motion-pentagone-gris.gif"
+        },
+        {
+          "id": "pentagone-creme-motion",
+          "name": "Pentagone · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-pentagone-creme.gif",
+          "category": "pentagone",
+          "file": "bloub-motion-pentagone-creme.gif"
+        },
+        {
+          "id": "fantome-encre-motion",
+          "name": "Fantome · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-fantome-encre.gif",
+          "category": "fantome",
+          "file": "bloub-motion-fantome-encre.gif"
+        },
+        {
+          "id": "fantome-brun-motion",
+          "name": "Fantome · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-fantome-brun.gif",
+          "category": "fantome",
+          "file": "bloub-motion-fantome-brun.gif"
+        },
+        {
+          "id": "fantome-rouge-motion",
+          "name": "Fantome · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-fantome-rouge.gif",
+          "category": "fantome",
+          "file": "bloub-motion-fantome-rouge.gif"
+        },
+        {
+          "id": "fantome-orange-motion",
+          "name": "Fantome · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-fantome-orange.gif",
+          "category": "fantome",
+          "file": "bloub-motion-fantome-orange.gif"
+        },
+        {
+          "id": "fantome-ambre-motion",
+          "name": "Fantome · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-fantome-ambre.gif",
+          "category": "fantome",
+          "file": "bloub-motion-fantome-ambre.gif"
+        },
+        {
+          "id": "fantome-vert-motion",
+          "name": "Fantome · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-fantome-vert.gif",
+          "category": "fantome",
+          "file": "bloub-motion-fantome-vert.gif"
+        },
+        {
+          "id": "fantome-turquoise-motion",
+          "name": "Fantome · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-fantome-turquoise.gif",
+          "category": "fantome",
+          "file": "bloub-motion-fantome-turquoise.gif"
+        },
+        {
+          "id": "fantome-bleu-motion",
+          "name": "Fantome · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-fantome-bleu.gif",
+          "category": "fantome",
+          "file": "bloub-motion-fantome-bleu.gif"
+        },
+        {
+          "id": "fantome-violet-motion",
+          "name": "Fantome · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-fantome-violet.gif",
+          "category": "fantome",
+          "file": "bloub-motion-fantome-violet.gif"
+        },
+        {
+          "id": "fantome-rose-motion",
+          "name": "Fantome · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-fantome-rose.gif",
+          "category": "fantome",
+          "file": "bloub-motion-fantome-rose.gif"
+        },
+        {
+          "id": "fantome-gris-motion",
+          "name": "Fantome · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-fantome-gris.gif",
+          "category": "fantome",
+          "file": "bloub-motion-fantome-gris.gif"
+        },
+        {
+          "id": "fantome-creme-motion",
+          "name": "Fantome · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-fantome-creme.gif",
+          "category": "fantome",
+          "file": "bloub-motion-fantome-creme.gif"
+        },
+        {
+          "id": "meduse-encre-motion",
+          "name": "Meduse · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-meduse-encre.gif",
+          "category": "meduse",
+          "file": "bloub-motion-meduse-encre.gif"
+        },
+        {
+          "id": "meduse-brun-motion",
+          "name": "Meduse · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-meduse-brun.gif",
+          "category": "meduse",
+          "file": "bloub-motion-meduse-brun.gif"
+        },
+        {
+          "id": "meduse-rouge-motion",
+          "name": "Meduse · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-meduse-rouge.gif",
+          "category": "meduse",
+          "file": "bloub-motion-meduse-rouge.gif"
+        },
+        {
+          "id": "meduse-orange-motion",
+          "name": "Meduse · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-meduse-orange.gif",
+          "category": "meduse",
+          "file": "bloub-motion-meduse-orange.gif"
+        },
+        {
+          "id": "meduse-ambre-motion",
+          "name": "Meduse · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-meduse-ambre.gif",
+          "category": "meduse",
+          "file": "bloub-motion-meduse-ambre.gif"
+        },
+        {
+          "id": "meduse-vert-motion",
+          "name": "Meduse · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-meduse-vert.gif",
+          "category": "meduse",
+          "file": "bloub-motion-meduse-vert.gif"
+        },
+        {
+          "id": "meduse-turquoise-motion",
+          "name": "Meduse · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-meduse-turquoise.gif",
+          "category": "meduse",
+          "file": "bloub-motion-meduse-turquoise.gif"
+        },
+        {
+          "id": "meduse-bleu-motion",
+          "name": "Meduse · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-meduse-bleu.gif",
+          "category": "meduse",
+          "file": "bloub-motion-meduse-bleu.gif"
+        },
+        {
+          "id": "meduse-violet-motion",
+          "name": "Meduse · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-meduse-violet.gif",
+          "category": "meduse",
+          "file": "bloub-motion-meduse-violet.gif"
+        },
+        {
+          "id": "meduse-rose-motion",
+          "name": "Meduse · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-meduse-rose.gif",
+          "category": "meduse",
+          "file": "bloub-motion-meduse-rose.gif"
+        },
+        {
+          "id": "meduse-gris-motion",
+          "name": "Meduse · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-meduse-gris.gif",
+          "category": "meduse",
+          "file": "bloub-motion-meduse-gris.gif"
+        },
+        {
+          "id": "meduse-creme-motion",
+          "name": "Meduse · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-meduse-creme.gif",
+          "category": "meduse",
+          "file": "bloub-motion-meduse-creme.gif"
+        },
+        {
+          "id": "poulpe-encre-motion",
+          "name": "Poulpe · Encre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-poulpe-encre.gif",
+          "category": "poulpe",
+          "file": "bloub-motion-poulpe-encre.gif"
+        },
+        {
+          "id": "poulpe-brun-motion",
+          "name": "Poulpe · Brun · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-poulpe-brun.gif",
+          "category": "poulpe",
+          "file": "bloub-motion-poulpe-brun.gif"
+        },
+        {
+          "id": "poulpe-rouge-motion",
+          "name": "Poulpe · Rouge · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-poulpe-rouge.gif",
+          "category": "poulpe",
+          "file": "bloub-motion-poulpe-rouge.gif"
+        },
+        {
+          "id": "poulpe-orange-motion",
+          "name": "Poulpe · Orange · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-poulpe-orange.gif",
+          "category": "poulpe",
+          "file": "bloub-motion-poulpe-orange.gif"
+        },
+        {
+          "id": "poulpe-ambre-motion",
+          "name": "Poulpe · Ambre · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-poulpe-ambre.gif",
+          "category": "poulpe",
+          "file": "bloub-motion-poulpe-ambre.gif"
+        },
+        {
+          "id": "poulpe-vert-motion",
+          "name": "Poulpe · Vert · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-poulpe-vert.gif",
+          "category": "poulpe",
+          "file": "bloub-motion-poulpe-vert.gif"
+        },
+        {
+          "id": "poulpe-turquoise-motion",
+          "name": "Poulpe · Turquoise · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-poulpe-turquoise.gif",
+          "category": "poulpe",
+          "file": "bloub-motion-poulpe-turquoise.gif"
+        },
+        {
+          "id": "poulpe-bleu-motion",
+          "name": "Poulpe · Bleu · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-poulpe-bleu.gif",
+          "category": "poulpe",
+          "file": "bloub-motion-poulpe-bleu.gif"
+        },
+        {
+          "id": "poulpe-violet-motion",
+          "name": "Poulpe · Violet · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-poulpe-violet.gif",
+          "category": "poulpe",
+          "file": "bloub-motion-poulpe-violet.gif"
+        },
+        {
+          "id": "poulpe-rose-motion",
+          "name": "Poulpe · Rose · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-poulpe-rose.gif",
+          "category": "poulpe",
+          "file": "bloub-motion-poulpe-rose.gif"
+        },
+        {
+          "id": "poulpe-gris-motion",
+          "name": "Poulpe · Gris · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-poulpe-gris.gif",
+          "category": "poulpe",
+          "file": "bloub-motion-poulpe-gris.gif"
+        },
+        {
+          "id": "poulpe-creme-motion",
+          "name": "Poulpe · Creme · Motion",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/motion/bloub-motion-poulpe-creme.gif",
+          "category": "poulpe",
+          "file": "bloub-motion-poulpe-creme.gif"
+        }
+      ]
     }
   ]
 }

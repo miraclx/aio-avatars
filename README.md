@@ -61,20 +61,21 @@ Picture links must be https. `shape` is `circle` or `square`, and `category` gro
 
 ## Optional Bloub Animated pack
 
-`public/bloub/packs.json` is a separate, optional source for AIOHub: 168 animated
-GIFs from Bloub's flat MIT bot (14 shapes x 12 colours, expressions rotating
-through the catalogue). Add `https://aio-avatars.miraclx.workers.dev/bloub/packs.json`
-under **Hub -> General -> Avatar packs**, or leave it out. It is not in the default
-gallery.
+`public/bloub/packs.json` is a separate, optional source for AIOHub with two packs
+from Bloub's flat MIT bot (14 shapes x 12 colours, expressions rotating through the
+catalogue):
 
-Each 192 px transparent GIF is a 3 second loop: 60 frames at 20 fps, common palette,
-eyes blinking and moving. GIF loads as an ordinary image in browsers and native
-players; loaders that do not animate GIFs still show the first frame. The output
-comes from Bloub's flat bot animation and GIF export path, generated with
-`@norbert_bodziony/bloub` 0.9.0. Assets and the manifest are under `public/bloub/`,
-with Bloub's licence and credit in the manifest and `LICENSE-BLOUB.txt`. Only the
-flat `BloubBot` output is used; the noncommercial plush and OpenBot entries are not
-included.
+- **Bloub Animated**: 168 idle loops, 192 px transparent, 60 frames at 20 fps, 3 s.
+- **Bloub Motion**: 168 active loops, 160 px transparent, 53 frames at 12 fps, 4.4 s
+  cycling through wink, play and orbit states with body morphs and orbit rings.
+
+Add `https://aio-avatars.miraclx.workers.dev/bloub/packs.json` under
+**Hub -> General -> Avatar packs**, or leave it out. It is not in the default
+gallery. GIF loads as an ordinary image in browsers and native players; loaders
+that do not animate GIFs still show the first frame. The manifest is under
+`public/bloub/`, with Bloub's licence and credit and `LICENSE-BLOUB.txt`. Generated
+GIFs are deployment artifacts and are not kept in git. Only the flat `BloubBot`
+output is used; the noncommercial plush and OpenBot entries are not included.
 
 ## Run your own copy
 
