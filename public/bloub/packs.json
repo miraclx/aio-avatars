@@ -1,0 +1,1192 @@
+{
+  "name": "Bloub",
+  "packs": [
+    {
+      "id": "bloub-animated",
+      "name": "Bloub Animated",
+      "shape": "circle",
+      "source": "Bloub",
+      "credit": "Bloub flat bot by Jérémy Perret",
+      "creditUrl": "https://github.com/NorbertBodziony/bloub",
+      "license": "MIT",
+      "items": [
+        {
+          "id": "cercle-encre",
+          "name": "Cercle · Encre · Neutre",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-cercle-encre.gif",
+          "category": "cercle",
+          "file": "bloub-cercle-encre.gif"
+        },
+        {
+          "id": "cercle-brun",
+          "name": "Cercle · Brun · Excite",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-cercle-brun.gif",
+          "category": "cercle",
+          "file": "bloub-cercle-brun.gif"
+        },
+        {
+          "id": "cercle-rouge",
+          "name": "Cercle · Rouge · Colere",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-cercle-rouge.gif",
+          "category": "cercle",
+          "file": "bloub-cercle-rouge.gif"
+        },
+        {
+          "id": "cercle-orange",
+          "name": "Cercle · Orange · Mefiant",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-cercle-orange.gif",
+          "category": "cercle",
+          "file": "bloub-cercle-orange.gif"
+        },
+        {
+          "id": "cercle-ambre",
+          "name": "Cercle · Ambre · Fier",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-cercle-ambre.gif",
+          "category": "cercle",
+          "file": "bloub-cercle-ambre.gif"
+        },
+        {
+          "id": "cercle-vert",
+          "name": "Cercle · Vert · Somnolent",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-cercle-vert.gif",
+          "category": "cercle",
+          "file": "bloub-cercle-vert.gif"
+        },
+        {
+          "id": "cercle-turquoise",
+          "name": "Cercle · Turquoise · Surpris",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-cercle-turquoise.gif",
+          "category": "cercle",
+          "file": "bloub-cercle-turquoise.gif"
+        },
+        {
+          "id": "cercle-bleu",
+          "name": "Cercle · Bleu · Hilare",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-cercle-bleu.gif",
+          "category": "cercle",
+          "file": "bloub-cercle-bleu.gif"
+        },
+        {
+          "id": "cercle-violet",
+          "name": "Cercle · Violet · Effraye",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-cercle-violet.gif",
+          "category": "cercle",
+          "file": "bloub-cercle-violet.gif"
+        },
+        {
+          "id": "cercle-rose",
+          "name": "Cercle · Rose · Curieux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-cercle-rose.gif",
+          "category": "cercle",
+          "file": "bloub-cercle-rose.gif"
+        },
+        {
+          "id": "cercle-gris",
+          "name": "Cercle · Gris · Blase",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-cercle-gris.gif",
+          "category": "cercle",
+          "file": "bloub-cercle-gris.gif"
+        },
+        {
+          "id": "cercle-creme",
+          "name": "Cercle · Creme · Attentif",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-cercle-creme.gif",
+          "category": "cercle",
+          "file": "bloub-cercle-creme.gif"
+        },
+        {
+          "id": "galet-encre",
+          "name": "Galet · Encre · Triste",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-galet-encre.gif",
+          "category": "galet",
+          "file": "bloub-galet-encre.gif"
+        },
+        {
+          "id": "galet-brun",
+          "name": "Galet · Brun · Confus",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-galet-brun.gif",
+          "category": "galet",
+          "file": "bloub-galet-brun.gif"
+        },
+        {
+          "id": "galet-rouge",
+          "name": "Galet · Rouge · Timide",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-galet-rouge.gif",
+          "category": "galet",
+          "file": "bloub-galet-rouge.gif"
+        },
+        {
+          "id": "galet-orange",
+          "name": "Galet · Orange · Neutre",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-galet-orange.gif",
+          "category": "galet",
+          "file": "bloub-galet-orange.gif"
+        },
+        {
+          "id": "galet-ambre",
+          "name": "Galet · Ambre · Excite",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-galet-ambre.gif",
+          "category": "galet",
+          "file": "bloub-galet-ambre.gif"
+        },
+        {
+          "id": "galet-vert",
+          "name": "Galet · Vert · Colere",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-galet-vert.gif",
+          "category": "galet",
+          "file": "bloub-galet-vert.gif"
+        },
+        {
+          "id": "galet-turquoise",
+          "name": "Galet · Turquoise · Mefiant",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-galet-turquoise.gif",
+          "category": "galet",
+          "file": "bloub-galet-turquoise.gif"
+        },
+        {
+          "id": "galet-bleu",
+          "name": "Galet · Bleu · Fier",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-galet-bleu.gif",
+          "category": "galet",
+          "file": "bloub-galet-bleu.gif"
+        },
+        {
+          "id": "galet-violet",
+          "name": "Galet · Violet · Somnolent",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-galet-violet.gif",
+          "category": "galet",
+          "file": "bloub-galet-violet.gif"
+        },
+        {
+          "id": "galet-rose",
+          "name": "Galet · Rose · Surpris",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-galet-rose.gif",
+          "category": "galet",
+          "file": "bloub-galet-rose.gif"
+        },
+        {
+          "id": "galet-gris",
+          "name": "Galet · Gris · Hilare",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-galet-gris.gif",
+          "category": "galet",
+          "file": "bloub-galet-gris.gif"
+        },
+        {
+          "id": "galet-creme",
+          "name": "Galet · Creme · Effraye",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-galet-creme.gif",
+          "category": "galet",
+          "file": "bloub-galet-creme.gif"
+        },
+        {
+          "id": "squircle-encre",
+          "name": "Squircle · Encre · Blase",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-squircle-encre.gif",
+          "category": "squircle",
+          "file": "bloub-squircle-encre.gif"
+        },
+        {
+          "id": "squircle-brun",
+          "name": "Squircle · Brun · Attentif",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-squircle-brun.gif",
+          "category": "squircle",
+          "file": "bloub-squircle-brun.gif"
+        },
+        {
+          "id": "squircle-rouge",
+          "name": "Squircle · Rouge · Heureux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-squircle-rouge.gif",
+          "category": "squircle",
+          "file": "bloub-squircle-rouge.gif"
+        },
+        {
+          "id": "squircle-orange",
+          "name": "Squircle · Orange · Triste",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-squircle-orange.gif",
+          "category": "squircle",
+          "file": "bloub-squircle-orange.gif"
+        },
+        {
+          "id": "squircle-ambre",
+          "name": "Squircle · Ambre · Confus",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-squircle-ambre.gif",
+          "category": "squircle",
+          "file": "bloub-squircle-ambre.gif"
+        },
+        {
+          "id": "squircle-vert",
+          "name": "Squircle · Vert · Timide",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-squircle-vert.gif",
+          "category": "squircle",
+          "file": "bloub-squircle-vert.gif"
+        },
+        {
+          "id": "squircle-turquoise",
+          "name": "Squircle · Turquoise · Neutre",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-squircle-turquoise.gif",
+          "category": "squircle",
+          "file": "bloub-squircle-turquoise.gif"
+        },
+        {
+          "id": "squircle-bleu",
+          "name": "Squircle · Bleu · Excite",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-squircle-bleu.gif",
+          "category": "squircle",
+          "file": "bloub-squircle-bleu.gif"
+        },
+        {
+          "id": "squircle-violet",
+          "name": "Squircle · Violet · Colere",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-squircle-violet.gif",
+          "category": "squircle",
+          "file": "bloub-squircle-violet.gif"
+        },
+        {
+          "id": "squircle-rose",
+          "name": "Squircle · Rose · Mefiant",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-squircle-rose.gif",
+          "category": "squircle",
+          "file": "bloub-squircle-rose.gif"
+        },
+        {
+          "id": "squircle-gris",
+          "name": "Squircle · Gris · Fier",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-squircle-gris.gif",
+          "category": "squircle",
+          "file": "bloub-squircle-gris.gif"
+        },
+        {
+          "id": "squircle-creme",
+          "name": "Squircle · Creme · Somnolent",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-squircle-creme.gif",
+          "category": "squircle",
+          "file": "bloub-squircle-creme.gif"
+        },
+        {
+          "id": "capsule-encre",
+          "name": "Capsule · Encre · Hilare",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-capsule-encre.gif",
+          "category": "capsule",
+          "file": "bloub-capsule-encre.gif"
+        },
+        {
+          "id": "capsule-brun",
+          "name": "Capsule · Brun · Effraye",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-capsule-brun.gif",
+          "category": "capsule",
+          "file": "bloub-capsule-brun.gif"
+        },
+        {
+          "id": "capsule-rouge",
+          "name": "Capsule · Rouge · Curieux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-capsule-rouge.gif",
+          "category": "capsule",
+          "file": "bloub-capsule-rouge.gif"
+        },
+        {
+          "id": "capsule-orange",
+          "name": "Capsule · Orange · Blase",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-capsule-orange.gif",
+          "category": "capsule",
+          "file": "bloub-capsule-orange.gif"
+        },
+        {
+          "id": "capsule-ambre",
+          "name": "Capsule · Ambre · Attentif",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-capsule-ambre.gif",
+          "category": "capsule",
+          "file": "bloub-capsule-ambre.gif"
+        },
+        {
+          "id": "capsule-vert",
+          "name": "Capsule · Vert · Heureux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-capsule-vert.gif",
+          "category": "capsule",
+          "file": "bloub-capsule-vert.gif"
+        },
+        {
+          "id": "capsule-turquoise",
+          "name": "Capsule · Turquoise · Triste",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-capsule-turquoise.gif",
+          "category": "capsule",
+          "file": "bloub-capsule-turquoise.gif"
+        },
+        {
+          "id": "capsule-bleu",
+          "name": "Capsule · Bleu · Confus",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-capsule-bleu.gif",
+          "category": "capsule",
+          "file": "bloub-capsule-bleu.gif"
+        },
+        {
+          "id": "capsule-violet",
+          "name": "Capsule · Violet · Timide",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-capsule-violet.gif",
+          "category": "capsule",
+          "file": "bloub-capsule-violet.gif"
+        },
+        {
+          "id": "capsule-rose",
+          "name": "Capsule · Rose · Neutre",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-capsule-rose.gif",
+          "category": "capsule",
+          "file": "bloub-capsule-rose.gif"
+        },
+        {
+          "id": "capsule-gris",
+          "name": "Capsule · Gris · Excite",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-capsule-gris.gif",
+          "category": "capsule",
+          "file": "bloub-capsule-gris.gif"
+        },
+        {
+          "id": "capsule-creme",
+          "name": "Capsule · Creme · Colere",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-capsule-creme.gif",
+          "category": "capsule",
+          "file": "bloub-capsule-creme.gif"
+        },
+        {
+          "id": "triangle-encre",
+          "name": "Triangle · Encre · Fier",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-triangle-encre.gif",
+          "category": "triangle",
+          "file": "bloub-triangle-encre.gif"
+        },
+        {
+          "id": "triangle-brun",
+          "name": "Triangle · Brun · Somnolent",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-triangle-brun.gif",
+          "category": "triangle",
+          "file": "bloub-triangle-brun.gif"
+        },
+        {
+          "id": "triangle-rouge",
+          "name": "Triangle · Rouge · Surpris",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-triangle-rouge.gif",
+          "category": "triangle",
+          "file": "bloub-triangle-rouge.gif"
+        },
+        {
+          "id": "triangle-orange",
+          "name": "Triangle · Orange · Hilare",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-triangle-orange.gif",
+          "category": "triangle",
+          "file": "bloub-triangle-orange.gif"
+        },
+        {
+          "id": "triangle-ambre",
+          "name": "Triangle · Ambre · Effraye",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-triangle-ambre.gif",
+          "category": "triangle",
+          "file": "bloub-triangle-ambre.gif"
+        },
+        {
+          "id": "triangle-vert",
+          "name": "Triangle · Vert · Curieux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-triangle-vert.gif",
+          "category": "triangle",
+          "file": "bloub-triangle-vert.gif"
+        },
+        {
+          "id": "triangle-turquoise",
+          "name": "Triangle · Turquoise · Blase",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-triangle-turquoise.gif",
+          "category": "triangle",
+          "file": "bloub-triangle-turquoise.gif"
+        },
+        {
+          "id": "triangle-bleu",
+          "name": "Triangle · Bleu · Attentif",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-triangle-bleu.gif",
+          "category": "triangle",
+          "file": "bloub-triangle-bleu.gif"
+        },
+        {
+          "id": "triangle-violet",
+          "name": "Triangle · Violet · Heureux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-triangle-violet.gif",
+          "category": "triangle",
+          "file": "bloub-triangle-violet.gif"
+        },
+        {
+          "id": "triangle-rose",
+          "name": "Triangle · Rose · Triste",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-triangle-rose.gif",
+          "category": "triangle",
+          "file": "bloub-triangle-rose.gif"
+        },
+        {
+          "id": "triangle-gris",
+          "name": "Triangle · Gris · Confus",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-triangle-gris.gif",
+          "category": "triangle",
+          "file": "bloub-triangle-gris.gif"
+        },
+        {
+          "id": "triangle-creme",
+          "name": "Triangle · Creme · Timide",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-triangle-creme.gif",
+          "category": "triangle",
+          "file": "bloub-triangle-creme.gif"
+        },
+        {
+          "id": "hexagone-encre",
+          "name": "Hexagone · Encre · Excite",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-hexagone-encre.gif",
+          "category": "hexagone",
+          "file": "bloub-hexagone-encre.gif"
+        },
+        {
+          "id": "hexagone-brun",
+          "name": "Hexagone · Brun · Colere",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-hexagone-brun.gif",
+          "category": "hexagone",
+          "file": "bloub-hexagone-brun.gif"
+        },
+        {
+          "id": "hexagone-rouge",
+          "name": "Hexagone · Rouge · Mefiant",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-hexagone-rouge.gif",
+          "category": "hexagone",
+          "file": "bloub-hexagone-rouge.gif"
+        },
+        {
+          "id": "hexagone-orange",
+          "name": "Hexagone · Orange · Fier",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-hexagone-orange.gif",
+          "category": "hexagone",
+          "file": "bloub-hexagone-orange.gif"
+        },
+        {
+          "id": "hexagone-ambre",
+          "name": "Hexagone · Ambre · Somnolent",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-hexagone-ambre.gif",
+          "category": "hexagone",
+          "file": "bloub-hexagone-ambre.gif"
+        },
+        {
+          "id": "hexagone-vert",
+          "name": "Hexagone · Vert · Surpris",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-hexagone-vert.gif",
+          "category": "hexagone",
+          "file": "bloub-hexagone-vert.gif"
+        },
+        {
+          "id": "hexagone-turquoise",
+          "name": "Hexagone · Turquoise · Hilare",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-hexagone-turquoise.gif",
+          "category": "hexagone",
+          "file": "bloub-hexagone-turquoise.gif"
+        },
+        {
+          "id": "hexagone-bleu",
+          "name": "Hexagone · Bleu · Effraye",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-hexagone-bleu.gif",
+          "category": "hexagone",
+          "file": "bloub-hexagone-bleu.gif"
+        },
+        {
+          "id": "hexagone-violet",
+          "name": "Hexagone · Violet · Curieux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-hexagone-violet.gif",
+          "category": "hexagone",
+          "file": "bloub-hexagone-violet.gif"
+        },
+        {
+          "id": "hexagone-rose",
+          "name": "Hexagone · Rose · Blase",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-hexagone-rose.gif",
+          "category": "hexagone",
+          "file": "bloub-hexagone-rose.gif"
+        },
+        {
+          "id": "hexagone-gris",
+          "name": "Hexagone · Gris · Attentif",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-hexagone-gris.gif",
+          "category": "hexagone",
+          "file": "bloub-hexagone-gris.gif"
+        },
+        {
+          "id": "hexagone-creme",
+          "name": "Hexagone · Creme · Heureux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-hexagone-creme.gif",
+          "category": "hexagone",
+          "file": "bloub-hexagone-creme.gif"
+        },
+        {
+          "id": "nuage-encre",
+          "name": "Nuage · Encre · Confus",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-nuage-encre.gif",
+          "category": "nuage",
+          "file": "bloub-nuage-encre.gif"
+        },
+        {
+          "id": "nuage-brun",
+          "name": "Nuage · Brun · Timide",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-nuage-brun.gif",
+          "category": "nuage",
+          "file": "bloub-nuage-brun.gif"
+        },
+        {
+          "id": "nuage-rouge",
+          "name": "Nuage · Rouge · Neutre",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-nuage-rouge.gif",
+          "category": "nuage",
+          "file": "bloub-nuage-rouge.gif"
+        },
+        {
+          "id": "nuage-orange",
+          "name": "Nuage · Orange · Excite",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-nuage-orange.gif",
+          "category": "nuage",
+          "file": "bloub-nuage-orange.gif"
+        },
+        {
+          "id": "nuage-ambre",
+          "name": "Nuage · Ambre · Colere",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-nuage-ambre.gif",
+          "category": "nuage",
+          "file": "bloub-nuage-ambre.gif"
+        },
+        {
+          "id": "nuage-vert",
+          "name": "Nuage · Vert · Mefiant",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-nuage-vert.gif",
+          "category": "nuage",
+          "file": "bloub-nuage-vert.gif"
+        },
+        {
+          "id": "nuage-turquoise",
+          "name": "Nuage · Turquoise · Fier",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-nuage-turquoise.gif",
+          "category": "nuage",
+          "file": "bloub-nuage-turquoise.gif"
+        },
+        {
+          "id": "nuage-bleu",
+          "name": "Nuage · Bleu · Somnolent",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-nuage-bleu.gif",
+          "category": "nuage",
+          "file": "bloub-nuage-bleu.gif"
+        },
+        {
+          "id": "nuage-violet",
+          "name": "Nuage · Violet · Surpris",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-nuage-violet.gif",
+          "category": "nuage",
+          "file": "bloub-nuage-violet.gif"
+        },
+        {
+          "id": "nuage-rose",
+          "name": "Nuage · Rose · Hilare",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-nuage-rose.gif",
+          "category": "nuage",
+          "file": "bloub-nuage-rose.gif"
+        },
+        {
+          "id": "nuage-gris",
+          "name": "Nuage · Gris · Effraye",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-nuage-gris.gif",
+          "category": "nuage",
+          "file": "bloub-nuage-gris.gif"
+        },
+        {
+          "id": "nuage-creme",
+          "name": "Nuage · Creme · Curieux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-nuage-creme.gif",
+          "category": "nuage",
+          "file": "bloub-nuage-creme.gif"
+        },
+        {
+          "id": "goutte-encre",
+          "name": "Goutte · Encre · Attentif",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-goutte-encre.gif",
+          "category": "goutte",
+          "file": "bloub-goutte-encre.gif"
+        },
+        {
+          "id": "goutte-brun",
+          "name": "Goutte · Brun · Heureux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-goutte-brun.gif",
+          "category": "goutte",
+          "file": "bloub-goutte-brun.gif"
+        },
+        {
+          "id": "goutte-rouge",
+          "name": "Goutte · Rouge · Triste",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-goutte-rouge.gif",
+          "category": "goutte",
+          "file": "bloub-goutte-rouge.gif"
+        },
+        {
+          "id": "goutte-orange",
+          "name": "Goutte · Orange · Confus",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-goutte-orange.gif",
+          "category": "goutte",
+          "file": "bloub-goutte-orange.gif"
+        },
+        {
+          "id": "goutte-ambre",
+          "name": "Goutte · Ambre · Timide",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-goutte-ambre.gif",
+          "category": "goutte",
+          "file": "bloub-goutte-ambre.gif"
+        },
+        {
+          "id": "goutte-vert",
+          "name": "Goutte · Vert · Neutre",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-goutte-vert.gif",
+          "category": "goutte",
+          "file": "bloub-goutte-vert.gif"
+        },
+        {
+          "id": "goutte-turquoise",
+          "name": "Goutte · Turquoise · Excite",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-goutte-turquoise.gif",
+          "category": "goutte",
+          "file": "bloub-goutte-turquoise.gif"
+        },
+        {
+          "id": "goutte-bleu",
+          "name": "Goutte · Bleu · Colere",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-goutte-bleu.gif",
+          "category": "goutte",
+          "file": "bloub-goutte-bleu.gif"
+        },
+        {
+          "id": "goutte-violet",
+          "name": "Goutte · Violet · Mefiant",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-goutte-violet.gif",
+          "category": "goutte",
+          "file": "bloub-goutte-violet.gif"
+        },
+        {
+          "id": "goutte-rose",
+          "name": "Goutte · Rose · Fier",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-goutte-rose.gif",
+          "category": "goutte",
+          "file": "bloub-goutte-rose.gif"
+        },
+        {
+          "id": "goutte-gris",
+          "name": "Goutte · Gris · Somnolent",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-goutte-gris.gif",
+          "category": "goutte",
+          "file": "bloub-goutte-gris.gif"
+        },
+        {
+          "id": "goutte-creme",
+          "name": "Goutte · Creme · Surpris",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-goutte-creme.gif",
+          "category": "goutte",
+          "file": "bloub-goutte-creme.gif"
+        },
+        {
+          "id": "carre-encre",
+          "name": "Carre · Encre · Effraye",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-carre-encre.gif",
+          "category": "carre",
+          "file": "bloub-carre-encre.gif"
+        },
+        {
+          "id": "carre-brun",
+          "name": "Carre · Brun · Curieux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-carre-brun.gif",
+          "category": "carre",
+          "file": "bloub-carre-brun.gif"
+        },
+        {
+          "id": "carre-rouge",
+          "name": "Carre · Rouge · Blase",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-carre-rouge.gif",
+          "category": "carre",
+          "file": "bloub-carre-rouge.gif"
+        },
+        {
+          "id": "carre-orange",
+          "name": "Carre · Orange · Attentif",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-carre-orange.gif",
+          "category": "carre",
+          "file": "bloub-carre-orange.gif"
+        },
+        {
+          "id": "carre-ambre",
+          "name": "Carre · Ambre · Heureux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-carre-ambre.gif",
+          "category": "carre",
+          "file": "bloub-carre-ambre.gif"
+        },
+        {
+          "id": "carre-vert",
+          "name": "Carre · Vert · Triste",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-carre-vert.gif",
+          "category": "carre",
+          "file": "bloub-carre-vert.gif"
+        },
+        {
+          "id": "carre-turquoise",
+          "name": "Carre · Turquoise · Confus",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-carre-turquoise.gif",
+          "category": "carre",
+          "file": "bloub-carre-turquoise.gif"
+        },
+        {
+          "id": "carre-bleu",
+          "name": "Carre · Bleu · Timide",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-carre-bleu.gif",
+          "category": "carre",
+          "file": "bloub-carre-bleu.gif"
+        },
+        {
+          "id": "carre-violet",
+          "name": "Carre · Violet · Neutre",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-carre-violet.gif",
+          "category": "carre",
+          "file": "bloub-carre-violet.gif"
+        },
+        {
+          "id": "carre-rose",
+          "name": "Carre · Rose · Excite",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-carre-rose.gif",
+          "category": "carre",
+          "file": "bloub-carre-rose.gif"
+        },
+        {
+          "id": "carre-gris",
+          "name": "Carre · Gris · Colere",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-carre-gris.gif",
+          "category": "carre",
+          "file": "bloub-carre-gris.gif"
+        },
+        {
+          "id": "carre-creme",
+          "name": "Carre · Creme · Mefiant",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-carre-creme.gif",
+          "category": "carre",
+          "file": "bloub-carre-creme.gif"
+        },
+        {
+          "id": "losange-encre",
+          "name": "Losange · Encre · Somnolent",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-losange-encre.gif",
+          "category": "losange",
+          "file": "bloub-losange-encre.gif"
+        },
+        {
+          "id": "losange-brun",
+          "name": "Losange · Brun · Surpris",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-losange-brun.gif",
+          "category": "losange",
+          "file": "bloub-losange-brun.gif"
+        },
+        {
+          "id": "losange-rouge",
+          "name": "Losange · Rouge · Hilare",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-losange-rouge.gif",
+          "category": "losange",
+          "file": "bloub-losange-rouge.gif"
+        },
+        {
+          "id": "losange-orange",
+          "name": "Losange · Orange · Effraye",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-losange-orange.gif",
+          "category": "losange",
+          "file": "bloub-losange-orange.gif"
+        },
+        {
+          "id": "losange-ambre",
+          "name": "Losange · Ambre · Curieux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-losange-ambre.gif",
+          "category": "losange",
+          "file": "bloub-losange-ambre.gif"
+        },
+        {
+          "id": "losange-vert",
+          "name": "Losange · Vert · Blase",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-losange-vert.gif",
+          "category": "losange",
+          "file": "bloub-losange-vert.gif"
+        },
+        {
+          "id": "losange-turquoise",
+          "name": "Losange · Turquoise · Attentif",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-losange-turquoise.gif",
+          "category": "losange",
+          "file": "bloub-losange-turquoise.gif"
+        },
+        {
+          "id": "losange-bleu",
+          "name": "Losange · Bleu · Heureux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-losange-bleu.gif",
+          "category": "losange",
+          "file": "bloub-losange-bleu.gif"
+        },
+        {
+          "id": "losange-violet",
+          "name": "Losange · Violet · Triste",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-losange-violet.gif",
+          "category": "losange",
+          "file": "bloub-losange-violet.gif"
+        },
+        {
+          "id": "losange-rose",
+          "name": "Losange · Rose · Confus",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-losange-rose.gif",
+          "category": "losange",
+          "file": "bloub-losange-rose.gif"
+        },
+        {
+          "id": "losange-gris",
+          "name": "Losange · Gris · Timide",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-losange-gris.gif",
+          "category": "losange",
+          "file": "bloub-losange-gris.gif"
+        },
+        {
+          "id": "losange-creme",
+          "name": "Losange · Creme · Neutre",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-losange-creme.gif",
+          "category": "losange",
+          "file": "bloub-losange-creme.gif"
+        },
+        {
+          "id": "pentagone-encre",
+          "name": "Pentagone · Encre · Colere",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-pentagone-encre.gif",
+          "category": "pentagone",
+          "file": "bloub-pentagone-encre.gif"
+        },
+        {
+          "id": "pentagone-brun",
+          "name": "Pentagone · Brun · Mefiant",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-pentagone-brun.gif",
+          "category": "pentagone",
+          "file": "bloub-pentagone-brun.gif"
+        },
+        {
+          "id": "pentagone-rouge",
+          "name": "Pentagone · Rouge · Fier",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-pentagone-rouge.gif",
+          "category": "pentagone",
+          "file": "bloub-pentagone-rouge.gif"
+        },
+        {
+          "id": "pentagone-orange",
+          "name": "Pentagone · Orange · Somnolent",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-pentagone-orange.gif",
+          "category": "pentagone",
+          "file": "bloub-pentagone-orange.gif"
+        },
+        {
+          "id": "pentagone-ambre",
+          "name": "Pentagone · Ambre · Surpris",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-pentagone-ambre.gif",
+          "category": "pentagone",
+          "file": "bloub-pentagone-ambre.gif"
+        },
+        {
+          "id": "pentagone-vert",
+          "name": "Pentagone · Vert · Hilare",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-pentagone-vert.gif",
+          "category": "pentagone",
+          "file": "bloub-pentagone-vert.gif"
+        },
+        {
+          "id": "pentagone-turquoise",
+          "name": "Pentagone · Turquoise · Effraye",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-pentagone-turquoise.gif",
+          "category": "pentagone",
+          "file": "bloub-pentagone-turquoise.gif"
+        },
+        {
+          "id": "pentagone-bleu",
+          "name": "Pentagone · Bleu · Curieux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-pentagone-bleu.gif",
+          "category": "pentagone",
+          "file": "bloub-pentagone-bleu.gif"
+        },
+        {
+          "id": "pentagone-violet",
+          "name": "Pentagone · Violet · Blase",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-pentagone-violet.gif",
+          "category": "pentagone",
+          "file": "bloub-pentagone-violet.gif"
+        },
+        {
+          "id": "pentagone-rose",
+          "name": "Pentagone · Rose · Attentif",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-pentagone-rose.gif",
+          "category": "pentagone",
+          "file": "bloub-pentagone-rose.gif"
+        },
+        {
+          "id": "pentagone-gris",
+          "name": "Pentagone · Gris · Heureux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-pentagone-gris.gif",
+          "category": "pentagone",
+          "file": "bloub-pentagone-gris.gif"
+        },
+        {
+          "id": "pentagone-creme",
+          "name": "Pentagone · Creme · Triste",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-pentagone-creme.gif",
+          "category": "pentagone",
+          "file": "bloub-pentagone-creme.gif"
+        },
+        {
+          "id": "fantome-encre",
+          "name": "Fantome · Encre · Timide",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-fantome-encre.gif",
+          "category": "fantome",
+          "file": "bloub-fantome-encre.gif"
+        },
+        {
+          "id": "fantome-brun",
+          "name": "Fantome · Brun · Neutre",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-fantome-brun.gif",
+          "category": "fantome",
+          "file": "bloub-fantome-brun.gif"
+        },
+        {
+          "id": "fantome-rouge",
+          "name": "Fantome · Rouge · Excite",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-fantome-rouge.gif",
+          "category": "fantome",
+          "file": "bloub-fantome-rouge.gif"
+        },
+        {
+          "id": "fantome-orange",
+          "name": "Fantome · Orange · Colere",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-fantome-orange.gif",
+          "category": "fantome",
+          "file": "bloub-fantome-orange.gif"
+        },
+        {
+          "id": "fantome-ambre",
+          "name": "Fantome · Ambre · Mefiant",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-fantome-ambre.gif",
+          "category": "fantome",
+          "file": "bloub-fantome-ambre.gif"
+        },
+        {
+          "id": "fantome-vert",
+          "name": "Fantome · Vert · Fier",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-fantome-vert.gif",
+          "category": "fantome",
+          "file": "bloub-fantome-vert.gif"
+        },
+        {
+          "id": "fantome-turquoise",
+          "name": "Fantome · Turquoise · Somnolent",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-fantome-turquoise.gif",
+          "category": "fantome",
+          "file": "bloub-fantome-turquoise.gif"
+        },
+        {
+          "id": "fantome-bleu",
+          "name": "Fantome · Bleu · Surpris",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-fantome-bleu.gif",
+          "category": "fantome",
+          "file": "bloub-fantome-bleu.gif"
+        },
+        {
+          "id": "fantome-violet",
+          "name": "Fantome · Violet · Hilare",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-fantome-violet.gif",
+          "category": "fantome",
+          "file": "bloub-fantome-violet.gif"
+        },
+        {
+          "id": "fantome-rose",
+          "name": "Fantome · Rose · Effraye",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-fantome-rose.gif",
+          "category": "fantome",
+          "file": "bloub-fantome-rose.gif"
+        },
+        {
+          "id": "fantome-gris",
+          "name": "Fantome · Gris · Curieux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-fantome-gris.gif",
+          "category": "fantome",
+          "file": "bloub-fantome-gris.gif"
+        },
+        {
+          "id": "fantome-creme",
+          "name": "Fantome · Creme · Blase",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-fantome-creme.gif",
+          "category": "fantome",
+          "file": "bloub-fantome-creme.gif"
+        },
+        {
+          "id": "meduse-encre",
+          "name": "Meduse · Encre · Heureux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-meduse-encre.gif",
+          "category": "meduse",
+          "file": "bloub-meduse-encre.gif"
+        },
+        {
+          "id": "meduse-brun",
+          "name": "Meduse · Brun · Triste",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-meduse-brun.gif",
+          "category": "meduse",
+          "file": "bloub-meduse-brun.gif"
+        },
+        {
+          "id": "meduse-rouge",
+          "name": "Meduse · Rouge · Confus",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-meduse-rouge.gif",
+          "category": "meduse",
+          "file": "bloub-meduse-rouge.gif"
+        },
+        {
+          "id": "meduse-orange",
+          "name": "Meduse · Orange · Timide",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-meduse-orange.gif",
+          "category": "meduse",
+          "file": "bloub-meduse-orange.gif"
+        },
+        {
+          "id": "meduse-ambre",
+          "name": "Meduse · Ambre · Neutre",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-meduse-ambre.gif",
+          "category": "meduse",
+          "file": "bloub-meduse-ambre.gif"
+        },
+        {
+          "id": "meduse-vert",
+          "name": "Meduse · Vert · Excite",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-meduse-vert.gif",
+          "category": "meduse",
+          "file": "bloub-meduse-vert.gif"
+        },
+        {
+          "id": "meduse-turquoise",
+          "name": "Meduse · Turquoise · Colere",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-meduse-turquoise.gif",
+          "category": "meduse",
+          "file": "bloub-meduse-turquoise.gif"
+        },
+        {
+          "id": "meduse-bleu",
+          "name": "Meduse · Bleu · Mefiant",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-meduse-bleu.gif",
+          "category": "meduse",
+          "file": "bloub-meduse-bleu.gif"
+        },
+        {
+          "id": "meduse-violet",
+          "name": "Meduse · Violet · Fier",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-meduse-violet.gif",
+          "category": "meduse",
+          "file": "bloub-meduse-violet.gif"
+        },
+        {
+          "id": "meduse-rose",
+          "name": "Meduse · Rose · Somnolent",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-meduse-rose.gif",
+          "category": "meduse",
+          "file": "bloub-meduse-rose.gif"
+        },
+        {
+          "id": "meduse-gris",
+          "name": "Meduse · Gris · Surpris",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-meduse-gris.gif",
+          "category": "meduse",
+          "file": "bloub-meduse-gris.gif"
+        },
+        {
+          "id": "meduse-creme",
+          "name": "Meduse · Creme · Hilare",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-meduse-creme.gif",
+          "category": "meduse",
+          "file": "bloub-meduse-creme.gif"
+        },
+        {
+          "id": "poulpe-encre",
+          "name": "Poulpe · Encre · Curieux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-poulpe-encre.gif",
+          "category": "poulpe",
+          "file": "bloub-poulpe-encre.gif"
+        },
+        {
+          "id": "poulpe-brun",
+          "name": "Poulpe · Brun · Blase",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-poulpe-brun.gif",
+          "category": "poulpe",
+          "file": "bloub-poulpe-brun.gif"
+        },
+        {
+          "id": "poulpe-rouge",
+          "name": "Poulpe · Rouge · Attentif",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-poulpe-rouge.gif",
+          "category": "poulpe",
+          "file": "bloub-poulpe-rouge.gif"
+        },
+        {
+          "id": "poulpe-orange",
+          "name": "Poulpe · Orange · Heureux",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-poulpe-orange.gif",
+          "category": "poulpe",
+          "file": "bloub-poulpe-orange.gif"
+        },
+        {
+          "id": "poulpe-ambre",
+          "name": "Poulpe · Ambre · Triste",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-poulpe-ambre.gif",
+          "category": "poulpe",
+          "file": "bloub-poulpe-ambre.gif"
+        },
+        {
+          "id": "poulpe-vert",
+          "name": "Poulpe · Vert · Confus",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-poulpe-vert.gif",
+          "category": "poulpe",
+          "file": "bloub-poulpe-vert.gif"
+        },
+        {
+          "id": "poulpe-turquoise",
+          "name": "Poulpe · Turquoise · Timide",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-poulpe-turquoise.gif",
+          "category": "poulpe",
+          "file": "bloub-poulpe-turquoise.gif"
+        },
+        {
+          "id": "poulpe-bleu",
+          "name": "Poulpe · Bleu · Neutre",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-poulpe-bleu.gif",
+          "category": "poulpe",
+          "file": "bloub-poulpe-bleu.gif"
+        },
+        {
+          "id": "poulpe-violet",
+          "name": "Poulpe · Violet · Excite",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-poulpe-violet.gif",
+          "category": "poulpe",
+          "file": "bloub-poulpe-violet.gif"
+        },
+        {
+          "id": "poulpe-rose",
+          "name": "Poulpe · Rose · Colere",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-poulpe-rose.gif",
+          "category": "poulpe",
+          "file": "bloub-poulpe-rose.gif"
+        },
+        {
+          "id": "poulpe-gris",
+          "name": "Poulpe · Gris · Mefiant",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-poulpe-gris.gif",
+          "category": "poulpe",
+          "file": "bloub-poulpe-gris.gif"
+        },
+        {
+          "id": "poulpe-creme",
+          "name": "Poulpe · Creme · Fier",
+          "url": "https://aio-avatars.miraclx.workers.dev/bloub/bloub-poulpe-creme.gif",
+          "category": "poulpe",
+          "file": "bloub-poulpe-creme.gif"
+        }
+      ]
+    }
+  ]
+}

@@ -55,6 +55,23 @@ show beside these.
 
 Picture links must be https. `shape` is `circle` or `square`, and `category` groups the pictures inside a pack.
 
+## Optional Bloub Animated pack
+
+`public/bloub/packs.json` is a separate, optional source for AIOHub: 168 animated
+GIFs from Bloub's flat MIT bot (14 shapes x 12 colours, expressions rotating
+through the catalogue). Add `https://aio-avatars.miraclx.workers.dev/bloub/packs.json`
+under **Hub -> General -> Avatar packs**, or leave it out. It is not in the default
+gallery.
+
+Each 192 px transparent GIF is a 3 second loop: 60 frames at 20 fps, common palette,
+eyes blinking and moving. GIF loads as an ordinary image in browsers and native
+players; loaders that do not animate GIFs still show the first frame. The output
+comes from Bloub's flat bot animation and GIF export path, generated with
+`@norbert_bodziony/bloub` 0.9.0. Assets and the manifest are under `public/bloub/`,
+with Bloub's licence and credit in the manifest and `LICENSE-BLOUB.txt`. Only the
+flat `BloubBot` output is used; the noncommercial plush and OpenBot entries are not
+included.
+
 ## Run your own copy
 
 ```

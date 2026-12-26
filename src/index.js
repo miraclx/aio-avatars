@@ -7,10 +7,12 @@ const CORS = {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.pathname === '/packs.json') {
+    const manifest = url.pathname === '/packs.json' || url.pathname.endsWith('/packs.json');
+    if (manifest) {
       if (request.method === 'OPTIONS') return new Response(null, {status: 204, headers: CORS});
       if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('Method not allowed', {status: 405, headers: CORS});
-      const res = await env.ASSETS.fetch(new Request(new URL('/data.json', url), {method: 'GET'}));
+      const asset = url.pathname === '/packs.json' ? '/data.json' : url.pathname;
+      const res = await env.ASSETS.fetch(new Request(new URL(asset, url), {method: 'GET'}));
       if (!res.ok) return new Response('Not found', {status: 404, headers: CORS});
       return new Response(request.method === 'HEAD' ? null : res.body, {
         status: 200,
