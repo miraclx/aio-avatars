@@ -1,14 +1,22 @@
 # AIO Avatars
 
-Profile pictures for everyone on your [AIOHub](https://github.com/miraclx/aiohub): 100 packs and 3,643 pictures, from
-Nuvio's artwork, community brand avatars and DiceBear's styles, including animated GIFs for DiceBear Animated. Browse
-them at [aio-avatars.miraclx.workers.dev](https://aio-avatars.miraclx.workers.dev/).
+Profile pictures for everyone on your [AIOHub](https://github.com/miraclx/aiohub): 3,643 to choose from, in 100 packs.
+Browse them at [aio-avatars.miraclx.workers.dev](https://aio-avatars.miraclx.workers.dev/).
 
-## Use it
+- **Nuvio:** 42 animals, portraits and sketches from Nuvio’s own profile artwork.
+- **Brand packs:** 2,509 Netflix, Disney+, Prime Video, Paramount+, PlayStation, Xbox and Steam profile pictures, and Sonny
+  Angels, from the community’s Jellyfin avatar collection.
+- **DiceBear:** 69 drawn styles, from Adventurer and Lorelei to Pixel Art, 12 pictures each.
+- **DiceBear Animated:** 22 of those styles, moving, 12 pictures each.
 
-AIOHub reads this list from the start. Open your profile, choose Picture, and pick one.
+## Choose one
 
-Any app can read the same list:
+In AIOHub, tap your picture under **You** and pick one from any pack, or press **Choose for me**. Every new hub has these
+packs from the start.
+
+## Read the list from any app
+
+The whole list is one file, `packs.json`:
 
 ```
 $ curl -s https://aio-avatars.miraclx.workers.dev/packs.json | jq '.packs[0] | {name, count: (.items | length), first: .items[0]}'
@@ -26,26 +34,22 @@ $ curl -s https://aio-avatars.miraclx.workers.dev/packs.json | jq '.packs[0] | {
 }
 ```
 
-Most pictures link to where their artist publishes them. The 22 DiceBear Animated packs are pre-rendered GIFs hosted
-here (192 px, 30 frames at 15 fps, 2 second loops), so they load and animate in apps that cannot animate SVG. Each pack
-carries its source's credit and license in `public/data.json`; DiceBear Animated styles are CC0 1.0.
+Each picture’s link points to where its maker publishes it. The animated packs are GIFs hosted on this site, so they move in
+any app that shows a GIF. Each pack names its source’s credit and license.
 
 ## Add your own pack
 
-Serve a file of the same shape over https and add its address in AIOHub under Hub, General, Avatar packs. Its packs
-show beside these.
+Put a file like this anywhere on https:
 
 ```json
 {
-  "version": 2,
+  "name": "Nora’s drawings",
   "packs": [
     {
       "id": "garden",
       "name": "Garden",
-      "source": "Your name or site",
-      "shape": "circle",
       "license": "CC BY 4.0",
-      "credit": "Drawn by you.",
+      "credit": "Drawn by Nora.",
       "creditUrl": "https://example.com/",
       "items": [
         {"id": "fern", "name": "Fern", "category": "plants", "url": "https://example.com/fern.png"}
@@ -55,7 +59,10 @@ show beside these.
 }
 ```
 
-Picture links must be https. `shape` is `circle` or `square`, and `category` groups the pictures inside a pack.
+Then, in AIOHub, open **Hub → General → Avatar packs**, press **+ Add a pack source** and paste its address. The Picture
+sheet shows its packs beside these, under the file’s `name`. A pack needs an `id`, a `name` and at least one picture with an
+https link; `category` groups the pictures inside it. When two sources have a pack with the same `id`, the one higher in the
+list shows.
 
 ## Run your own copy
 
@@ -63,9 +70,10 @@ Picture links must be https. `shape` is `circle` or `square`, and `category` gro
 npx wrangler deploy
 ```
 
-The packs live in `public/data.json`. The gallery is `public/index.html`, `public/app.js` and `public/style.css`.
+The packs live in `public/data.json`. The gallery is `public/index.html`, `public/app.js` and `public/style.css`. The animated
+packs’ GIFs still load from aio-avatars.miraclx.workers.dev, where their links point.
 
 ## License
 
-MIT or Apache-2.0, at your option, unless a file says otherwise. Each pack carries its source's own credit and license
+MIT or Apache-2.0, at your option, unless a file says otherwise. Each pack carries its source’s own credit and license
 in `public/data.json`.
